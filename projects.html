@@ -1,0 +1,562 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="src/output.css" />
+    <title>Projects</title>
+  </head>
+  <body>
+    <div class="page min-h-screen bg-[#f1f5f9] flex">
+      <!-- start sidebar -->
+      <div class="sidebar relative bg-white w-14 p-2 md:w-56 md:p-5 shadow-2xl">
+        <h3
+          class="text-sm md:text-xl font-bold mb-4 md:mb-7 text-center relative md:before:content-[''] md:before:-bottom-4 md:before:absolute md:before:w-20 md:before:h-0.5 md:before:bg-black md:before:left-1/2 md:before:-translate-1/2 md:after:content-[''] md:after:absolute md:after:-bottom-8.5 md:after:border-4 md:after:border-white md:after:border-solid md:after:rounded-full md:after:w-5 md:after:h-5 md:after:bg-black md:after:left-1/2 md:after:-translate-1/2"
+        >
+          Elzero
+        </h3>
+        <ul>
+          <li>
+            <a
+              href="index.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-chart-bar fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Dashboard</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="settings.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-solid fa-gear fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Settings</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="profile.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-user fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Profile</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="projects.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md active hover:bg-gray-200"
+              ><i class="fa-solid fa-diagram-project fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Projects</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="courses.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-solid fa-graduation-cap fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Courses</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="friends.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-circle-user fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Friends</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="files.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-file fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Files</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="plans.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-credit-card fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Plans</span></a
+            >
+          </li>
+        </ul>
+      </div>
+      <!-- end sidebar -->
+      <!-- start content -->
+      <div class="content w-full overflow-hidden">
+        <!-- start head -->
+        <div
+          class="head flex bg-white justify-between px-1 py-4 sm:p-4 items-center"
+        >
+          <div class="search">
+            <form class="ml-2 sm:ml-3 relative">
+              <i
+                class="fa-solid text-secondary-grey fa-magnifying-glass absolute left-4 top-1/2 -translate-1/2"
+              ></i>
+              <input
+                class="w-32 focus:w-36 sm:w-44 sm:focus:w-52 transition-all focus:text-sm focus:placeholder:opacity-0 duration-300 outline outline-gray-200 outline-solid p-2 pl-8 rounded-xl"
+                type="search"
+                placeholder="Type A Keyword"
+              />
+            </form>
+          </div>
+          <div class="icons flex items-center">
+            <span
+              class="relative before:content-[''] before:w-2 before:h-2 before:absolute before:bg-secondary-red before:rounded-full before:top-0 before:right-0"
+              ><i class="fa-regular fa-bell fa-lg"></i
+            ></span>
+            <img class="w-8 ml-3" src="imgs/avatar.png" alt="avatar" />
+          </div>
+        </div>
+        <!-- end head -->
+        <h1
+          class="m-5 mb-12 relative text-3xl font-bold before:content-[''] before:left-0 before:absolute before:w-32 before:h-1 before:bg-white before:-bottom-5 after:content-[''] after:left-0 after:absolute after:w-10 after:h-1 after:bg-black after:-bottom-5"
+        >
+          Projects
+        </h1>
+        <!-- start wrapper -->
+        <div class="wrapper xl:grid xl:grid-cols-2 xl:gap-5 xl:mx-5 xl:mb-5">
+          <!-- start Elzero Dashboard -->
+          <div
+            class="elzero-dashboard p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <div class="relative mb-10">
+              <h3 class="font-medium">Elzero Dashboard</h3>
+              <p class="text-sm sm:text-base text-gray-400 font-medium mt-1">
+                Elzero Dashboard Project Design And Programming And Hosting
+              </p>
+              <span class="absolute -right-3 -top-4 text-sm text-gray-400"
+                >15/10/2021
+              </span>
+            </div>
+            <div class="flex">
+              <img
+                class="rounded-full w-10 hover:z-50 cursor-pointer"
+                src="imgs/team-01.png"
+                alt="team"
+              />
+              <img
+                class="rounded-full w-10 border-2 border-solid border-white -ml-4 hover:z-50 cursor-pointer"
+                src="imgs/team-02.png"
+                alt="team"
+              />
+              <img
+                class="rounded-full w-10 border-2 border-solid border-white -ml-4 hover:z-50 cursor-pointer"
+                src="imgs/team-03.png"
+                alt="team"
+              />
+              <img
+                class="rounded-full w-10 border-2 border-solid border-white -ml-4 hover:z-50 cursor-pointer"
+                src="imgs/team-04.png"
+                alt="team"
+              />
+              <img
+                class="rounded-full w-10 border-2 border-solid border-white -ml-4 hover:z-50 cursor-pointer"
+                src="imgs/team-05.png"
+                alt="team"
+              />
+            </div>
+            <div
+              class="flex flex-col sm:flex-row justify-end gap-1 border-y my-5 py-5 border-solid border-gray-200"
+            >
+              <span class="bg-gray-200 w-fit px-2 py-1 rounded-md text-sm"
+                >Programming
+              </span>
+              <span class="bg-gray-200 w-fit px-2 py-1 rounded-md text-sm"
+                >Design
+              </span>
+              <span class="bg-gray-200 w-fit px-2 py-1 rounded-md text-sm"
+                >Hosting
+              </span>
+              <span class="bg-gray-200 w-fit px-2 py-1 rounded-md text-sm"
+                >Marketing
+              </span>
+            </div>
+            <div class="flex gap-2 justify-between items-center">
+              <div
+                class="w-64 h-2 bg-gray-300 rounded-full relative before:content-[''] before:absolute before:top-0 before:left-0 before:bg-secondary-red before:h-full before:w-3/5 before:rounded-full"
+              ></div>
+              <span class="text-sm font-medium text-gray-400"> 2500$</span>
+            </div>
+          </div>
+          <!-- end Elzero Dashboard -->
+          <!-- start Academy Portal -->
+          <div
+            class="academy-portal p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <div class="relative mb-10">
+              <h3 class="font-medium">Academy Portal</h3>
+              <p class="text-sm sm:text-base text-gray-400 font-medium mt-1">
+                Academy Portal Project Design And Programming
+              </p>
+              <span class="absolute -right-3 -top-4 text-sm text-gray-400"
+                >15/6/2022
+              </span>
+            </div>
+            <div class="flex">
+              <img
+                class="rounded-full w-10 hover:z-50 cursor-pointer"
+                src="imgs/team-01.png"
+                alt="team"
+              />
+
+              <img
+                class="rounded-full w-10 border-2 border-solid border-white -ml-4 hover:z-50 cursor-pointer"
+                src="imgs/team-04.png"
+                alt="team"
+              />
+              <img
+                class="rounded-full w-10 border-2 border-solid border-white -ml-4 hover:z-50 cursor-pointer"
+                src="imgs/team-05.png"
+                alt="team"
+              />
+            </div>
+            <div
+              class="flex flex-col sm:flex-row justify-end gap-1 border-y my-5 py-5 border-solid border-gray-200"
+            >
+              <span class="bg-gray-200 w-fit px-2 py-1 rounded-md text-sm"
+                >Programming
+              </span>
+              <span class="bg-gray-200 w-fit px-2 py-1 rounded-md text-sm"
+                >Design
+              </span>
+            </div>
+            <div class="flex gap-2 justify-between items-center">
+              <div
+                class="w-64 h-2 bg-gray-300 rounded-full relative before:content-[''] before:absolute before:top-0 before:left-0 before:bg-secondary-green before:h-full before:w-1/5 before:rounded-full"
+              ></div>
+              <span class="text-sm font-medium text-gray-400"> 1500$</span>
+            </div>
+          </div>
+          <!-- end Academy Portal -->
+          <!-- start Chatting Application -->
+          <div
+            class="elzero-dashboard p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <div class="relative mb-10">
+              <h3 class="font-medium">Chatting Application</h3>
+              <p class="text-sm sm:text-base text-gray-400 font-medium mt-1">
+                Chatting Application Project Design
+              </p>
+              <span class="absolute -right-3 -top-4 text-sm text-gray-400"
+                >15/10/2021
+              </span>
+            </div>
+            <div class="flex">
+              <img
+                class="rounded-full w-10 hover:z-50 cursor-pointer"
+                src="imgs/team-01.png"
+                alt="team"
+              />
+
+              <img
+                class="rounded-full w-10 border-2 border-solid border-white -ml-4 hover:z-50 cursor-pointer"
+                src="imgs/team-05.png"
+                alt="team"
+              />
+            </div>
+            <div
+              class="flex flex-col sm:flex-row justify-end gap-1 border-y my-5 py-5 border-solid border-gray-200"
+            >
+              <span class="bg-gray-200 w-fit px-2 py-1 rounded-md text-sm"
+                >Programming
+              </span>
+            </div>
+            <div class="flex gap-2 justify-between items-center">
+              <div
+                class="w-64 h-2 bg-gray-300 rounded-full relative before:content-[''] before:absolute before:top-0 before:left-0 before:bg-secondary-orange before:h-full before:w-4/5 before:rounded-full"
+              ></div>
+              <span class="text-sm font-medium text-gray-400"> 950$</span>
+            </div>
+          </div>
+          <!-- end Chatting Application -->
+          <!-- start Ahmed Dashboard -->
+          <div
+            class="elzero-dashboard p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <div class="relative mb-10">
+              <h3 class="font-medium">Ahmed Dashboard</h3>
+              <p class="text-sm sm:text-base text-gray-400 font-medium mt-1">
+                Ahmed Dashboard Project Design And Programming And Hosting
+              </p>
+              <span class="absolute -right-3 -top-4 text-sm text-gray-400"
+                >15/10/2021
+              </span>
+            </div>
+            <div class="flex">
+              <img
+                class="rounded-full w-10 hover:z-50 cursor-pointer"
+                src="imgs/team-01.png"
+                alt="team"
+              />
+
+              <img
+                class="rounded-full w-10 border-2 border-solid border-white -ml-4 hover:z-50 cursor-pointer"
+                src="imgs/team-03.png"
+                alt="team"
+              />
+              <img
+                class="rounded-full w-10 border-2 border-solid border-white -ml-4 hover:z-50 cursor-pointer"
+                src="imgs/team-04.png"
+                alt="team"
+              />
+              <img
+                class="rounded-full w-10 border-2 border-solid border-white -ml-4 hover:z-50 cursor-pointer"
+                src="imgs/team-05.png"
+                alt="team"
+              />
+            </div>
+            <div
+              class="flex flex-col sm:flex-row justify-end gap-1 border-y my-5 py-5 border-solid border-gray-200"
+            >
+              <span class="bg-gray-200 w-fit px-2 py-1 rounded-md text-sm"
+                >Programming
+              </span>
+              <span class="bg-gray-200 w-fit px-2 py-1 rounded-md text-sm"
+                >Design
+              </span>
+              <span class="bg-gray-200 w-fit px-2 py-1 rounded-md text-sm"
+                >Hosting
+              </span>
+              <span class="bg-gray-200 w-fit px-2 py-1 rounded-md text-sm"
+                >Marketing
+              </span>
+            </div>
+            <div class="flex gap-2 justify-between items-center">
+              <div
+                class="w-64 h-2 bg-gray-300 rounded-full relative before:content-[''] before:absolute before:top-0 before:left-0 before:bg-primary before:h-full before:w-full before:rounded-full"
+              ></div>
+              <span class="text-sm font-medium text-gray-400"> 9999$</span>
+            </div>
+          </div>
+          <!-- end Ahmed Dashboard -->
+          <!-- start Elzero Dashboard -->
+          <div
+            class="elzero-dashboard p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <div class="relative mb-10">
+              <h3 class="font-medium">Elzero Dashboard</h3>
+              <p class="text-sm sm:text-base text-gray-400 font-medium mt-1">
+                Elzero Dashboard Project Design And Programming And Hosting
+              </p>
+              <span class="absolute -right-3 -top-4 text-sm text-gray-400"
+                >15/10/2021
+              </span>
+            </div>
+            <div class="flex">
+              <img
+                class="rounded-full w-10 hover:z-50 cursor-pointer"
+                src="imgs/team-01.png"
+                alt="team"
+              />
+              <img
+                class="rounded-full w-10 border-2 border-solid border-white -ml-4 hover:z-50 cursor-pointer"
+                src="imgs/team-02.png"
+                alt="team"
+              />
+              <img
+                class="rounded-full w-10 border-2 border-solid border-white -ml-4 hover:z-50 cursor-pointer"
+                src="imgs/team-03.png"
+                alt="team"
+              />
+              <img
+                class="rounded-full w-10 border-2 border-solid border-white -ml-4 hover:z-50 cursor-pointer"
+                src="imgs/team-04.png"
+                alt="team"
+              />
+              <img
+                class="rounded-full w-10 border-2 border-solid border-white -ml-4 hover:z-50 cursor-pointer"
+                src="imgs/team-05.png"
+                alt="team"
+              />
+            </div>
+            <div
+              class="flex flex-col sm:flex-row justify-end gap-1 border-y my-5 py-5 border-solid border-gray-200"
+            >
+              <span class="bg-gray-200 w-fit px-2 py-1 rounded-md text-sm"
+                >Programming
+              </span>
+              <span class="bg-gray-200 w-fit px-2 py-1 rounded-md text-sm"
+                >Design
+              </span>
+              <span class="bg-gray-200 w-fit px-2 py-1 rounded-md text-sm"
+                >Hosting
+              </span>
+              <span class="bg-gray-200 w-fit px-2 py-1 rounded-md text-sm"
+                >Marketing
+              </span>
+            </div>
+            <div class="flex gap-2 justify-between items-center">
+              <div
+                class="w-64 h-2 bg-gray-300 rounded-full relative before:content-[''] before:absolute before:top-0 before:left-0 before:bg-secondary-red before:h-full before:w-3/5 before:rounded-full"
+              ></div>
+              <span class="text-sm font-medium text-gray-400"> 2500$</span>
+            </div>
+          </div>
+          <!-- end Elzero Dashboard -->
+          <!-- start Academy Portal -->
+          <div
+            class="academy-portal p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <div class="relative mb-10">
+              <h3 class="font-medium">Academy Portal</h3>
+              <p class="text-sm sm:text-base text-gray-400 font-medium mt-1">
+                Academy Portal Project Design And Programming
+              </p>
+              <span class="absolute -right-3 -top-4 text-sm text-gray-400"
+                >15/6/2022
+              </span>
+            </div>
+            <div class="flex">
+              <img
+                class="rounded-full w-10 hover:z-50 cursor-pointer"
+                src="imgs/team-01.png"
+                alt="team"
+              />
+
+              <img
+                class="rounded-full w-10 border-2 border-solid border-white -ml-4 hover:z-50 cursor-pointer"
+                src="imgs/team-04.png"
+                alt="team"
+              />
+              <img
+                class="rounded-full w-10 border-2 border-solid border-white -ml-4 hover:z-50 cursor-pointer"
+                src="imgs/team-05.png"
+                alt="team"
+              />
+            </div>
+            <div
+              class="flex flex-col sm:flex-row justify-end gap-1 border-y my-5 py-5 border-solid border-gray-200"
+            >
+              <span class="bg-gray-200 w-fit px-2 py-1 rounded-md text-sm"
+                >Programming
+              </span>
+              <span class="bg-gray-200 w-fit px-2 py-1 rounded-md text-sm"
+                >Design
+              </span>
+            </div>
+            <div class="flex gap-2 justify-between items-center">
+              <div
+                class="w-64 h-2 bg-gray-300 rounded-full relative before:content-[''] before:absolute before:top-0 before:left-0 before:bg-secondary-green before:h-full before:w-1/5 before:rounded-full"
+              ></div>
+              <span class="text-sm font-medium text-gray-400"> 1500$</span>
+            </div>
+          </div>
+          <!-- end Academy Portal -->
+          <!-- start Chatting Application -->
+          <div
+            class="elzero-dashboard p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <div class="relative mb-10">
+              <h3 class="font-medium">Chatting Application</h3>
+              <p class="text-sm sm:text-base text-gray-400 font-medium mt-1">
+                Chatting Application Project Design
+              </p>
+              <span class="absolute -right-3 -top-4 text-sm text-gray-400"
+                >15/10/2021
+              </span>
+            </div>
+            <div class="flex">
+              <img
+                class="rounded-full w-10 hover:z-50 cursor-pointer"
+                src="imgs/team-01.png"
+                alt="team"
+              />
+
+              <img
+                class="rounded-full w-10 border-2 border-solid border-white -ml-4 hover:z-50 cursor-pointer"
+                src="imgs/team-05.png"
+                alt="team"
+              />
+            </div>
+            <div
+              class="flex flex-col sm:flex-row justify-end gap-1 border-y my-5 py-5 border-solid border-gray-200"
+            >
+              <span class="bg-gray-200 w-fit px-2 py-1 rounded-md text-sm"
+                >Programming
+              </span>
+            </div>
+            <div class="flex gap-2 justify-between items-center">
+              <div
+                class="w-64 h-2 bg-gray-300 rounded-full relative before:content-[''] before:absolute before:top-0 before:left-0 before:bg-secondary-orange before:h-full before:w-4/5 before:rounded-full"
+              ></div>
+              <span class="text-sm font-medium text-gray-400"> 950$</span>
+            </div>
+          </div>
+          <!-- end Chatting Application -->
+          <!-- start Ahmed Dashboard -->
+          <div
+            class="elzero-dashboard p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <div class="relative mb-10">
+              <h3 class="font-medium">Ahmed Dashboard</h3>
+              <p class="text-sm sm:text-base text-gray-400 font-medium mt-1">
+                Ahmed Dashboard Project Design And Programming And Hosting
+              </p>
+              <span class="absolute -right-3 -top-4 text-sm text-gray-400"
+                >15/10/2021
+              </span>
+            </div>
+            <div class="flex">
+              <img
+                class="rounded-full w-10 hover:z-50 cursor-pointer"
+                src="imgs/team-01.png"
+                alt="team"
+              />
+
+              <img
+                class="rounded-full w-10 border-2 border-solid border-white -ml-4 hover:z-50 cursor-pointer"
+                src="imgs/team-03.png"
+                alt="team"
+              />
+              <img
+                class="rounded-full w-10 border-2 border-solid border-white -ml-4 hover:z-50 cursor-pointer"
+                src="imgs/team-04.png"
+                alt="team"
+              />
+              <img
+                class="rounded-full w-10 border-2 border-solid border-white -ml-4 hover:z-50 cursor-pointer"
+                src="imgs/team-05.png"
+                alt="team"
+              />
+            </div>
+            <div
+              class="flex flex-col sm:flex-row justify-end gap-1 border-y my-5 py-5 border-solid border-gray-200"
+            >
+              <span class="bg-gray-200 w-fit px-2 py-1 rounded-md text-sm"
+                >Programming
+              </span>
+              <span class="bg-gray-200 w-fit px-2 py-1 rounded-md text-sm"
+                >Design
+              </span>
+              <span class="bg-gray-200 w-fit px-2 py-1 rounded-md text-sm"
+                >Hosting
+              </span>
+              <span class="bg-gray-200 w-fit px-2 py-1 rounded-md text-sm"
+                >Marketing
+              </span>
+            </div>
+            <div class="flex gap-2 justify-between items-center">
+              <div
+                class="w-64 h-2 bg-gray-300 rounded-full relative before:content-[''] before:absolute before:top-0 before:left-0 before:bg-primary before:h-full before:w-full before:rounded-full"
+              ></div>
+              <span class="text-sm font-medium text-gray-400"> 9999$</span>
+            </div>
+          </div>
+          <!-- end Ahmed Dashboard -->
+        </div>
+        <!-- end wrapper -->
+      </div>
+      <!-- end content -->
+    </div>
+  </body>
+</html>

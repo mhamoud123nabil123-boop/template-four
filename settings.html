@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="src/output.css" />
+
+    <title>Settings</title>
+  </head>
+  <body>
+    <div class="page min-h-screen bg-[#f1f5f9] flex">
+      <!-- start sidebar -->
+      <div class="sidebar relative bg-white w-14 p-2 md:w-56 md:p-5 shadow-2xl">
+        <h3
+          class="text-sm md:text-xl font-bold mb-4 md:mb-7 text-center relative md:before:content-[''] md:before:-bottom-4 md:before:absolute md:before:w-20 md:before:h-0.5 md:before:bg-black md:before:left-1/2 md:before:-translate-1/2 md:after:content-[''] md:after:absolute md:after:-bottom-8.5 md:after:border-4 md:after:border-white md:after:border-solid md:after:rounded-full md:after:w-5 md:after:h-5 md:after:bg-black md:after:left-1/2 md:after:-translate-1/2"
+        >
+          Elzero
+        </h3>
+        <ul>
+          <li>
+            <a
+              href="index.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-chart-bar fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Dashboard</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="settings.html"
+              class="p-2.5 flex mb-2.5 items-center active rounded-md hover:bg-gray-200"
+              ><i class="fa-solid fa-gear fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Settings</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="profile.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-user fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Profile</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="projects.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-solid fa-diagram-project fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Projects</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="courses.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-solid fa-graduation-cap fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Courses</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="friends.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-circle-user fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Friends</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="files.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-file fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Files</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="plans.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-credit-card fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Plans</span></a
+            >
+          </li>
+        </ul>
+      </div>
+      <!-- end sidebar -->
+      <!-- start content -->
+      <div class="content w-full overflow-hidden">
+        <!-- start head -->
+        <div
+          class="head flex bg-white justify-between px-1 py-4 sm:p-4 items-center"
+        >
+          <div class="search">
+            <form class="ml-2 sm:ml-3 relative">
+              <i
+                class="fa-solid text-secondary-grey fa-magnifying-glass absolute left-4 top-1/2 -translate-1/2"
+              ></i>
+              <input
+                class="w-32 focus:w-36 sm:w-44 sm:focus:w-52 transition-all focus:text-sm focus:placeholder:opacity-0 duration-300 outline outline-gray-200 outline-solid p-2 pl-8 rounded-xl"
+                type="search"
+                placeholder="Type A Keyword"
+              />
+            </form>
+          </div>
+          <div class="icons flex items-center">
+            <span
+              class="relative before:content-[''] before:w-2 before:h-2 before:absolute before:bg-secondary-red before:rounded-full before:top-0 before:right-0"
+              ><i class="fa-regular fa-bell fa-lg"></i
+            ></span>
+            <img class="w-8 ml-3" src="imgs/avatar.png" alt="avatar" />
+          </div>
+        </div>
+        <!-- end head -->
+        <h1
+          class="m-5 mb-12 relative text-3xl font-bold before:content-[''] before:left-0 before:absolute before:w-32 before:h-1 before:bg-white before:-bottom-5 after:content-[''] after:left-0 after:absolute after:w-10 after:h-1 after:bg-black after:-bottom-5"
+        >
+          Settings
+        </h1>
+
+        <!-- start wrapper -->
+        <div class="wrapper xl:grid xl:grid-cols-2 xl:gap-5 xl:mx-5 xl:mb-5">
+          <!-- start site control -->
+          <div
+            class="site-control p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <div class="mb-7">
+              <h2 class="text-2xl font-bold">Site Control</h2>
+              <p class="text-sm sm:text-base text-gray-400 font-medium mt-1">
+                Control The Website If There Is Maintenance
+              </p>
+            </div>
+            <div class="flex justify-between items-center">
+              <div>
+                <h3 class="font-bold">Website Control</h3>
+                <p class="text-sm text-gray-400 font-medium mt-1">
+                  Open/Close Website And Type The Reason
+                </p>
+              </div>
+              <label>
+                <input class="appearance-none peer" checked type="checkbox" />
+                <div
+                  class="toggle cursor-pointer transition-all duration-300 relative w-14 sm:w-20 h-8 bg-gray-300 rounded-3xl ml-1 peer-checked:bg-primary sm:peer-checked:before:left-13 before:absolute before:w-6 before:h-6 before:bg-white before:rounded-full before:left-1 before:top-1 before:duration-300 before:content-['']"
+                ></div>
+              </label>
+            </div>
+            <textarea
+              placeholder="Close Message Contact"
+              class="resize-none w-full h-36 border border-solid border-gray-300 mt-7 p-3 text-sm focus:outline-none rounded-md"
+            ></textarea>
+          </div>
+          <!-- end site control -->
+          <!-- start General Info -->
+          <div
+            class="general-info p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <div class="mb-7">
+              <h2 class="text-2xl font-bold">General Info</h2>
+              <p class="text-sm sm:text-base text-gray-400 font-medium mt-1">
+                General Information About Your Account
+              </p>
+            </div>
+            <div>
+              <label class="text-gray-400">First Name </label>
+              <input
+                type="text"
+                placeholder="First Name"
+                class="w-full border border-solid border-gray-300 my-2 p-3 text-sm focus:outline-none rounded-md"
+              />
+            </div>
+            <div>
+              <label class="text-gray-400">Last Name </label>
+              <input
+                type="text"
+                placeholder="Last Name"
+                class="w-full border border-solid border-gray-300 my-2 p-3 text-sm focus:outline-none rounded-md"
+              />
+            </div>
+            <div>
+              <label class="text-gray-400">Email </label>
+              <div class="flex justify-between items-center">
+                <input
+                  type="email"
+                  value="***@gmail"
+                  disabled
+                  class="w-full bg-gray-200 text-gray-400 cursor-no-drop border border-solid border-gray-300 my-2 p-3 text-sm focus:outline-none rounded-md"
+                />
+                <a class="ml-5 text-primary font-medium" href="#">Change</a>
+              </div>
+            </div>
+          </div>
+          <!-- end General Info -->
+          <!-- start Security Info -->
+          <div
+            class="security-info p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <div class="mb-7">
+              <h2 class="text-2xl font-bold">Security Info</h2>
+              <p class="text-sm sm:text-base text-gray-400 font-medium mt-1">
+                Security Information About Your Account
+              </p>
+            </div>
+            <div
+              class="flex justify-between items-center pb-5 mb-4 border-b border-solid border-gray-200"
+            >
+              <div>
+                <h3 class="font-bold">Password</h3>
+                <p class="text-sm text-gray-400 font-medium mt-1">
+                  Last Change On 25/10/2021
+                </p>
+              </div>
+              <a
+                href="settings.html"
+                class="bg-primary px-2 py-1 rounded-md text-white duration-300 hover:bg-primary-alt"
+                >Change</a
+              >
+            </div>
+            <div
+              class="flex justify-between items-center pb-5 mb-4 border-b border-solid border-gray-200"
+            >
+              <div>
+                <h3 class="font-bold">Two-Factor Authentication</h3>
+                <p class="text-sm text-gray-400 font-medium mt-1">
+                  Enable/Disable The Feature
+                </p>
+              </div>
+              <label>
+                <input class="appearance-none peer" checked type="checkbox" />
+                <div
+                  class="toggle cursor-pointer transition-all duration-300 relative w-14 sm:w-20 h-8 bg-gray-300 rounded-3xl ml-1 peer-checked:bg-primary sm:peer-checked:before:left-13 before:absolute before:w-6 before:h-6 before:bg-white before:rounded-full before:left-1 before:top-1 before:duration-300 before:content-['']"
+                ></div>
+              </label>
+            </div>
+            <div class="flex justify-between items-center mb-4">
+              <div>
+                <h3 class="font-bold">Devices</h3>
+                <p class="text-sm text-gray-400 font-medium mt-1">
+                  Check The Login Devices List
+                </p>
+              </div>
+              <a href="settings.html" class="bg-gray-200 px-2 py-1 rounded-md"
+                >Devices</a
+              >
+            </div>
+          </div>
+          <!-- end Security Info -->
+          <!-- start Social Info-->
+          <div
+            class="social-info p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <div class="mb-7">
+              <h2 class="text-2xl font-bold">Social Info</h2>
+              <p class="text-sm sm:text-base text-gray-400 font-medium mt-1">
+                Social Media Information
+              </p>
+            </div>
+            <div class="flex items-center mb-4">
+              <div
+                class="w-10 h-10 bg-gray-100 flex justify-center items-center rounded-l-md border-t border-b border-l border-solid border-gray-300"
+              >
+                <i class="fa-brands fa-twitter text-gray-400"></i>
+              </div>
+              <input
+                class="w-full focus:outline-none text-sm h-10 p-3 bg-gray-100 rounded-r-md border border-solid border-gray-300"
+                type="text"
+                placeholder="Twitter Username"
+              />
+            </div>
+            <div class="flex items-center mb-4">
+              <div
+                class="w-10 h-10 bg-gray-100 flex justify-center items-center rounded-l-md border-t border-b border-l border-solid border-gray-300"
+              >
+                <i class="fa-brands fa-facebook-f text-gray-400"></i>
+              </div>
+              <input
+                class="w-full focus:outline-none text-sm h-10 p-3 bg-gray-100 rounded-r-md border border-solid border-gray-300"
+                type="text"
+                placeholder="Facebook Username"
+              />
+            </div>
+            <div class="flex items-center mb-4">
+              <div
+                class="w-10 h-10 bg-gray-100 flex justify-center items-center rounded-l-md border-t border-b border-l border-solid border-gray-300"
+              >
+                <i class="fa-brands fa-linkedin text-gray-400"></i>
+              </div>
+              <input
+                class="w-full focus:outline-none text-sm h-10 p-3 bg-gray-100 rounded-r-md border border-solid border-gray-300"
+                type="text"
+                placeholder="Linkedin Username"
+              />
+            </div>
+            <div class="flex items-center">
+              <div
+                class="w-10 h-10 bg-gray-100 flex justify-center items-center rounded-l-md border-t border-b border-l border-solid border-gray-300"
+              >
+                <i class="fa-brands fa-youtube text-gray-400"></i>
+              </div>
+              <input
+                class="w-full focus:outline-none text-sm h-10 p-3 bg-gray-100 rounded-r-md border border-solid border-gray-300"
+                type="text"
+                placeholder="Youtube Username"
+              />
+            </div>
+          </div>
+          <!-- end Social Info-->
+          <!-- start Widgets Control-->
+          <div
+            class="widgets-control p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <div class="mb-7">
+              <h2 class="text-2xl font-bold">Widgets Control</h2>
+              <p class="text-sm sm:text-base text-gray-400 font-medium mt-1">
+                Show/Hide Widgets
+              </p>
+            </div>
+            <div class="flex items-center mb-2">
+              <input
+                class="cursor-pointer w-4 h-4"
+                checked
+                type="checkbox"
+                id="one"
+              />
+              <label class="cursor-pointer ml-2 font-medium" for="one"
+                >Quick Draft
+              </label>
+            </div>
+            <div class="flex items-center mb-2">
+              <input class="cursor-pointer w-4 h-4" type="checkbox" id="one" />
+              <label class="cursor-pointer ml-2 font-medium" for="one"
+                >Yearly Targets
+              </label>
+            </div>
+            <div class="flex items-center mb-2">
+              <input
+                class="cursor-pointer w-4 h-4"
+                checked
+                type="checkbox"
+                id="one"
+              />
+              <label class="cursor-pointer ml-2 font-medium" for="one"
+                >Tickets Statistics
+              </label>
+            </div>
+            <div class="flex items-center mb-2">
+              <input class="cursor-pointer w-4 h-4" type="checkbox" id="one" />
+              <label class="cursor-pointer ml-2 font-medium" for="one"
+                >Latest News
+              </label>
+            </div>
+            <div class="flex items-center mb-2">
+              <input
+                class="cursor-pointer w-4 h-4"
+                checked
+                type="checkbox"
+                id="one"
+              />
+              <label class="cursor-pointer ml-2 font-medium" for="one"
+                >Latest Tasks
+              </label>
+            </div>
+            <div class="flex items-center mb-2">
+              <input
+                class="cursor-pointer w-4 h-4"
+                checked
+                type="checkbox"
+                id="one"
+              />
+              <label class="cursor-pointer ml-2 font-medium" for="one"
+                >Top Search Items
+              </label>
+            </div>
+          </div>
+          <!-- end Widgets Control-->
+          <!-- start Backup Manager-->
+          <div
+            class="backup-manager p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <div class="mb-7">
+              <h2 class="text-2xl font-bold">Backup Manager</h2>
+              <p class="text-sm sm:text-base text-gray-400 font-medium mt-1">
+                Control Backup Time And Location
+              </p>
+            </div>
+            <div class="pb-2 border-b border-solid border-gray-200">
+              <div class="flex items-center mb-2">
+                <input
+                  class="cursor-pointer w-5 h-5"
+                  name="server"
+                  type="radio"
+                  id="daily"
+                />
+                <label class="cursor-pointer ml-2 font-medium" for="daily"
+                  >Daily
+                </label>
+              </div>
+              <div class="flex items-center mb-2">
+                <input
+                  class="cursor-pointer w-5 h-5"
+                  name="server"
+                  type="radio"
+                  id="weekly"
+                />
+                <label class="cursor-pointer ml-2 font-medium" for="weekly"
+                  >Weekly
+                </label>
+              </div>
+              <div class="flex items-center mb-2">
+                <input
+                  class="cursor-pointer w-5 h-5"
+                  name="server"
+                  type="radio"
+                  id="monthly"
+                />
+                <label class="cursor-pointer ml-2 font-medium" for="monthly"
+                  >Monthly
+                </label>
+              </div>
+            </div>
+            <div class="mt-3 grid sm:grid-cols-3 gap-2">
+              <div class="text-center p-2 border border-solid border-gray-200">
+                <i class="fa-solid fa-server mb-2.5"></i>
+                <span class="block">Megaman</span>
+              </div>
+              <div class="text-center p-2 border border-solid border-gray-200">
+                <i class="fa-solid fa-server mb-2.5"></i>
+                <span class="block">Zero</span>
+              </div>
+              <div class="text-center p-2 border border-solid border-gray-200">
+                <i class="fa-solid fa-server mb-2.5"></i>
+                <span class="block">Sigma</span>
+              </div>
+            </div>
+          </div>
+          <!-- end Backup Manager-->
+        </div>
+        <!-- end wrapper -->
+      </div>
+    </div>
+  </body>
+</html>

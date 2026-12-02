@@ -1,0 +1,449 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="src/output.css" />
+    <title>Profile</title>
+  </head>
+  <body>
+    <div class="page min-h-screen bg-[#f1f5f9] flex">
+      <!-- start sidebar -->
+      <div class="sidebar relative bg-white w-14 p-2 md:w-56 md:p-5 shadow-2xl">
+        <h3
+          class="text-sm md:text-xl font-bold mb-4 md:mb-7 text-center relative md:before:content-[''] md:before:-bottom-4 md:before:absolute md:before:w-20 md:before:h-0.5 md:before:bg-black md:before:left-1/2 md:before:-translate-1/2 md:after:content-[''] md:after:absolute md:after:-bottom-8.5 md:after:border-4 md:after:border-white md:after:border-solid md:after:rounded-full md:after:w-5 md:after:h-5 md:after:bg-black md:after:left-1/2 md:after:-translate-1/2"
+        >
+          Elzero
+        </h3>
+        <ul>
+          <li>
+            <a
+              href="index.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-chart-bar fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Dashboard</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="settings.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-solid fa-gear fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Settings</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="profile.html"
+              class="p-2.5 flex mb-2.5 items-center active rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-user fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Profile</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="projects.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-solid fa-diagram-project fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Projects</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="courses.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-solid fa-graduation-cap fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Courses</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="friends.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-circle-user fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Friends</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="files.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-file fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Files</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="plans.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-credit-card fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Plans</span></a
+            >
+          </li>
+        </ul>
+      </div>
+      <!-- end sidebar -->
+      <!-- start content -->
+      <div class="content w-full overflow-hidden">
+        <!-- start head -->
+        <div
+          class="head flex bg-white justify-between px-1 py-4 sm:p-4 items-center"
+        >
+          <div class="search">
+            <form class="ml-2 sm:ml-3 relative">
+              <i
+                class="fa-solid text-secondary-grey fa-magnifying-glass absolute left-4 top-1/2 -translate-1/2"
+              ></i>
+              <input
+                class="w-32 focus:w-36 sm:w-44 sm:focus:w-52 transition-all focus:text-sm focus:placeholder:opacity-0 duration-300 outline outline-gray-200 outline-solid p-2 pl-8 rounded-xl"
+                type="search"
+                placeholder="Type A Keyword"
+              />
+            </form>
+          </div>
+          <div class="icons flex items-center">
+            <span
+              class="relative before:content-[''] before:w-2 before:h-2 before:absolute before:bg-secondary-red before:rounded-full before:top-0 before:right-0"
+              ><i class="fa-regular fa-bell fa-lg"></i
+            ></span>
+            <img class="w-8 ml-3" src="imgs/avatar.png" alt="avatar" />
+          </div>
+        </div>
+        <!-- end head -->
+        <h1
+          class="m-5 mb-12 relative text-3xl font-bold before:content-[''] before:left-0 before:absolute before:w-32 before:h-1 before:bg-white before:-bottom-5 after:content-[''] after:left-0 after:absolute after:w-10 after:h-1 after:bg-black after:-bottom-5"
+        >
+          Profile
+        </h1>
+
+        <div class="mx-1 sm:mx-5">
+          <!-- start Over view -->
+          <div
+            class="over-view p-5 mb-4 bg-white rounded-xl overflow-hidden w-full shadow-md flex flex-col sm:flex-row items-center"
+          >
+            <div
+              class="avatar-box min-w-72 sm:border-r sm:border-solid sm:border-gray-200 text-center"
+            >
+              <img class="w-32 mx-auto" src="imgs/avatar.png" alt="avatar" />
+              <h1 class="font-bold text-lg my-3">Osama Elzero</h1>
+              <p class="text-gray-400">Level 20</p>
+              <div
+                class="w-28 my-3 mx-auto relative rounded-full before:content-[''] before:rounded-full before:absolute before:left-0 before:h-full before:w-2/3 before:bg-primary bg-gray-200 h-1"
+              ></div>
+              <div class="text-amber-500 text-sm my-3">
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+                <i class="fa-solid fa-star"></i>
+              </div>
+              <span class="text-gray-400 text-sm">550 Rating </span>
+            </div>
+            <div class="info-box flex-1">
+              <div
+                class="row-info hover:bg-gray-100 duration-300 border-b border-solid border-gray-200 p-5"
+              >
+                <h2 class="text-gray-400 mb-2">General Information</h2>
+                <div class="flex flex-wrap items-center">
+                  <div class="min-w-60 mb-1 sm:mb-0">
+                    <span class="text-sm text-gray-400">Full Name:</span>
+                    <span class="text-sm font-bold">Osama Mohamed</span>
+                  </div>
+                  <div class="min-w-60 mb-1 sm:mb-0">
+                    <span class="text-sm text-gray-400">Gender: </span>
+                    <span class="text-sm font-bold">Male</span>
+                  </div>
+                  <div class="min-w-60 mb-1 sm:mb-0">
+                    <span class="text-sm text-gray-400">Country: </span>
+                    <span class="text-sm font-bold">Egypt</span>
+                  </div>
+                  <label>
+                    <input
+                      class="appearance-none peer hidden"
+                      checked=""
+                      type="checkbox"
+                    />
+                    <div
+                      class="toggle cursor-pointer transition-all duration-300 relative w-14 sm:w-20 h-8 bg-gray-300 rounded-3xl ml-1 peer-checked:bg-primary sm:peer-checked:before:left-13 before:absolute before:w-6 before:h-6 before:bg-white before:rounded-full before:left-1 before:top-1 before:duration-300 before:content-['']"
+                    ></div>
+                  </label>
+                </div>
+              </div>
+              <div
+                class="row-info hover:bg-gray-100 duration-300 border-b border-solid border-gray-200 p-5"
+              >
+                <h2 class="text-gray-400 mb-2">Personal Information</h2>
+                <div class="flex flex-wrap items-center">
+                  <div class="min-w-60 mb-1 sm:mb-0">
+                    <span class="text-sm text-gray-400">Email:</span>
+                    <span class="text-sm font-bold">o@nn.sa</span>
+                  </div>
+                  <div class="min-w-60 mb-1 sm:mb-0">
+                    <span class="text-sm text-gray-400">Phone: </span>
+                    <span class="text-sm font-bold">019123456789</span>
+                  </div>
+                  <div class="min-w-60 mb-1 sm:mb-0">
+                    <span class="text-sm text-gray-400">Date Of Birth: </span>
+                    <span class="text-sm font-bold">25/10/1982</span>
+                  </div>
+                  <label>
+                    <input
+                      class="appearance-none peer hidden"
+                      type="checkbox"
+                    />
+                    <div
+                      class="toggle cursor-pointer transition-all duration-300 relative w-14 sm:w-20 h-8 bg-gray-300 rounded-3xl ml-1 peer-checked:bg-primary sm:peer-checked:before:left-13 before:absolute before:w-6 before:h-6 before:bg-white before:rounded-full before:left-1 before:top-1 before:duration-300 before:content-['']"
+                    ></div>
+                  </label>
+                </div>
+              </div>
+              <div
+                class="row-info hover:bg-gray-100 duration-300 border-b border-solid border-gray-200 p-5"
+              >
+                <h2 class="text-gray-400 mb-2">Job Information</h2>
+                <div class="flex flex-wrap items-center">
+                  <div class="min-w-60 mb-1 sm:mb-0">
+                    <span class="text-sm text-gray-400">Title:</span>
+                    <span class="text-sm font-bold">Full Stack Developer</span>
+                  </div>
+                  <div class="min-w-60 mb-1 sm:mb-0">
+                    <span class="text-sm text-gray-400"
+                      >Programming Language:
+                    </span>
+                    <span class="text-sm font-bold">Python</span>
+                  </div>
+                  <div class="min-w-60 mb-1 sm:mb-0">
+                    <span class="text-sm text-gray-400">
+                      Years Of Experience:
+                    </span>
+                    <span class="text-sm font-bold">15+</span>
+                  </div>
+                  <label>
+                    <input
+                      class="appearance-none peer hidden"
+                      checked=""
+                      type="checkbox"
+                    />
+                    <div
+                      class="toggle cursor-pointer transition-all duration-300 relative w-14 sm:w-20 h-8 bg-gray-300 rounded-3xl ml-1 peer-checked:bg-primary sm:peer-checked:before:left-13 before:absolute before:w-6 before:h-6 before:bg-white before:rounded-full before:left-1 before:top-1 before:duration-300 before:content-['']"
+                    ></div>
+                  </label>
+                </div>
+              </div>
+              <div class="row-info hover:bg-gray-100 duration-300 p-5">
+                <h2 class="text-gray-400 mb-2">Billing Information</h2>
+                <div class="flex flex-wrap items-center">
+                  <div class="min-w-60 mb-1 sm:mb-0">
+                    <span class="text-sm text-gray-400">Payment Method:</span>
+                    <span class="text-sm font-bold">Paypal</span>
+                  </div>
+                  <div class="min-w-60 mb-1 sm:mb-0">
+                    <span class="text-sm text-gray-400">Email: </span>
+                    <span class="text-sm font-bold">email@website.com</span>
+                  </div>
+                  <div class="min-w-60 mb-1 sm:mb-0">
+                    <span class="text-sm text-gray-400">Subscription: </span>
+                    <span class="text-sm font-bold">Monthly</span>
+                  </div>
+                  <label>
+                    <input
+                      class="appearance-none peer hidden"
+                      checked=""
+                      type="checkbox"
+                    />
+                    <div
+                      class="toggle cursor-pointer transition-all duration-300 relative w-14 sm:w-20 h-8 bg-gray-300 rounded-3xl ml-1 peer-checked:bg-primary sm:peer-checked:before:left-13 before:absolute before:w-6 before:h-6 before:bg-white before:rounded-full before:left-1 before:top-1 before:duration-300 before:content-['']"
+                    ></div>
+                  </label>
+                </div>
+              </div>
+            </div>
+          </div>
+          <!-- end Over view -->
+          <!-- start other data -->
+          <div class="xl:grid xl:grid-cols-3 xl:gap-5">
+            <!-- start my skills -->
+            <div
+              class="my-skills mb-5 xl:mb-0 bg-whit p-5 bg-white rounded-xl overflow-hidden shadow-md col-span-1"
+            >
+              <div class="mb-7">
+                <h2 class="text-2xl font-bold">My Skills</h2>
+                <p class="text-gray-400 font-medium mt-1">
+                  Complete Skills List
+                </p>
+              </div>
+              <div
+                class="row-skills mb-3 pb-3 border-b border-gray-200 flex gap-2 items-center border-solid text-sm"
+              >
+                <span class="bg-gray-200 font-medium px-2 py-1 block rounded-md"
+                  >HTML</span
+                >
+                <span class="bg-gray-200 font-medium px-2 py-1 block rounded-md"
+                  >Pugjs</span
+                >
+                <span class="bg-gray-200 font-medium px-2 py-1 block rounded-md"
+                  >HAML</span
+                >
+              </div>
+              <div
+                class="row-skills mb-3 pb-3 border-b border-gray-200 flex gap-2 items-center border-solid text-sm"
+              >
+                <span class="bg-gray-200 font-medium px-2 py-1 block rounded-md"
+                  >CSS</span
+                >
+                <span class="bg-gray-200 font-medium px-2 py-1 block rounded-md"
+                  >SAAS</span
+                >
+                <span class="bg-gray-200 font-medium px-2 py-1 block rounded-md"
+                  >STYLUS</span
+                >
+              </div>
+              <div
+                class="row-skills mb-3 pb-3 border-b border-gray-200 flex gap-2 items-center border-solid text-sm"
+              >
+                <span class="bg-gray-200 font-medium px-2 py-1 block rounded-md"
+                  >JAVASCRIPT</span
+                >
+
+                <span class="bg-gray-200 font-medium px-2 py-1 block rounded-md"
+                  >TYPESCRIPT</span
+                >
+              </div>
+              <div
+                class="row-skills mb-3 pb-3 border-b border-gray-200 flex gap-2 items-center border-solid text-sm"
+              >
+                <span class="bg-gray-200 font-medium px-2 py-1 block rounded-md"
+                  >VUEJS</span
+                >
+
+                <span class="bg-gray-200 font-medium px-2 py-1 block rounded-md"
+                  >REACT</span
+                >
+              </div>
+              <div
+                class="row-skills mb-3 pb-3 border-b border-gray-200 flex gap-2 items-center border-solid text-sm"
+              >
+                <span class="bg-gray-200 font-medium px-2 py-1 block rounded-md"
+                  >JEST</span
+                >
+
+                <span class="bg-gray-200 font-medium px-2 py-1 block rounded-md"
+                  >JASMINE</span
+                >
+              </div>
+              <div
+                class="row-skills mb-3 pb-3 border-b border-gray-200 flex gap-2 items-center border-solid text-sm"
+              >
+                <span class="bg-gray-200 font-medium px-2 py-1 block rounded-md"
+                  >PHP</span
+                >
+
+                <span class="bg-gray-200 font-medium px-2 py-1 block rounded-md"
+                  >LARAVEL</span
+                >
+              </div>
+              <div class="row-skills flex gap-2 items-center text-sm">
+                <span class="bg-gray-200 font-medium px-2 py-1 block rounded-md"
+                  >PYTHON</span
+                >
+
+                <span class="bg-gray-200 font-medium px-2 py-1 block rounded-md"
+                  >DJANGO</span
+                >
+              </div>
+            </div>
+            <!-- end my skills -->
+            <!-- start Latest Activities -->
+            <div
+              class="latest-activities p-5 bg-white rounded-xl overflow-hidden shadow-md col-span-2"
+            >
+              <div class="mb-7">
+                <h2 class="text-2xl font-bold">Latest Activities</h2>
+                <p class="text-gray-400 font-medium mt-1">
+                  Latest Activities Done By The User
+                </p>
+              </div>
+              <div
+                class="row-activites flex flex-col sm:flex-row justify-between items-center pb-5 mb-5 border-b border-solid border-gray-200"
+              >
+                <img class="w-16" src="imgs/activity-01.png" alt="activity" />
+                <div
+                  class="flex-1 ml-0 text-center sm:text-left sm:ml-5 mt-2 sm:mt-0"
+                >
+                  <p class="mb-2 font-medium">Store</p>
+                  <span class="text-gray-400"
+                    >Bought The Mastering Python Course</span
+                  >
+                </div>
+                <div>
+                  <p class="mb-2 font-medium text-center sm:text-left">18:10</p>
+                  <span class="text-gray-400">Yesterday</span>
+                </div>
+              </div>
+              <div
+                class="row-activites flex flex-col sm:flex-row justify-between items-center pb-5 mb-5 border-b border-solid border-gray-200"
+              >
+                <img class="w-16" src="imgs/activity-02.png" alt="activity" />
+                <div
+                  class="flex-1 ml-0 text-center sm:text-left sm:ml-5 mt-2 sm:mt-0"
+                >
+                  <p class="mb-2 font-medium">Academy</p>
+                  <span class="text-gray-400">Got The PHP Certificate </span>
+                </div>
+                <div class="mt-2">
+                  <p class="mb-2 font-medium text-center sm:text-left">16:05</p>
+                  <span class="text-gray-400">Yesterday</span>
+                </div>
+              </div>
+              <div
+                class="row-activites flex flex-col sm:flex-row justify-between items-center pb-5 mb-5 border-b border-solid border-gray-200"
+              >
+                <img class="w-16" src="imgs/activity-03.png" alt="activity" />
+                <div
+                  class="flex-1 ml-0 text-center sm:text-left sm:ml-5 mt-2 sm:mt-0"
+                >
+                  <p class="mb-2 font-medium">Badges</p>
+                  <span class="text-gray-400"
+                    >Unlocked The 10 Skills Badge
+                  </span>
+                </div>
+                <div class="mt-2">
+                  <p class="mb-2 font-medium text-center sm:text-left">18:05</p>
+                  <span class="text-gray-400">Yesterday</span>
+                </div>
+              </div>
+              <div
+                class="row-activites flex flex-col sm:flex-row justify-between items-center"
+              >
+                <img class="w-16" src="imgs/activity-03.png" alt="activity" />
+                <div
+                  class="flex-1 ml-0 text-center sm:text-left sm:ml-5 mt-2 sm:mt-0"
+                >
+                  <p class="mb-2 font-medium">Badges</p>
+                  <span class="text-gray-400"
+                    >Unlocked The 10 Skills Badge
+                  </span>
+                </div>
+                <div class="mt-2">
+                  <p class="mb-2 font-medium text-center sm:text-left">18:05</p>
+                  <span class="text-gray-400">Yesterday</span>
+                </div>
+              </div>
+            </div>
+            <!-- end Latest Activities -->
+          </div>
+          <!-- end other data -->
+        </div>
+      </div>
+      <!-- end content -->
+    </div>
+  </body>
+</html>

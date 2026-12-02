@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="src/output.css" />
+    <title>Courses</title>
+  </head>
+  <body>
+    <div class="page min-h-screen bg-[#f1f5f9] flex">
+      <!-- start sidebar -->
+      <div class="sidebar relative bg-white w-14 p-2 md:w-56 md:p-5 shadow-2xl">
+        <h3
+          class="text-sm md:text-xl font-bold mb-4 md:mb-7 text-center relative md:before:content-[''] md:before:-bottom-4 md:before:absolute md:before:w-20 md:before:h-0.5 md:before:bg-black md:before:left-1/2 md:before:-translate-1/2 md:after:content-[''] md:after:absolute md:after:-bottom-8.5 md:after:border-4 md:after:border-white md:after:border-solid md:after:rounded-full md:after:w-5 md:after:h-5 md:after:bg-black md:after:left-1/2 md:after:-translate-1/2"
+        >
+          Elzero
+        </h3>
+        <ul>
+          <li>
+            <a
+              href="index.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-chart-bar fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Dashboard</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="settings.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-solid fa-gear fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Settings</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="profile.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-user fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Profile</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="projects.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-solid fa-diagram-project fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Projects</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="courses.html"
+              class="p-2.5 flex mb-2.5 active items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-solid fa-graduation-cap fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Courses</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="friends.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-circle-user fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Friends</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="files.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-file fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Files</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="plans.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-credit-card fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Plans</span></a
+            >
+          </li>
+        </ul>
+      </div>
+      <!-- end sidebar -->
+      <!-- start content -->
+      <div class="content w-full overflow-hidden">
+        <!-- start head -->
+        <div
+          class="head flex bg-white justify-between px-1 py-4 sm:p-4 items-center"
+        >
+          <div class="search">
+            <form class="ml-2 sm:ml-3 relative">
+              <i
+                class="fa-solid text-secondary-grey fa-magnifying-glass absolute left-4 top-1/2 -translate-1/2"
+              ></i>
+              <input
+                class="w-32 focus:w-36 sm:w-44 sm:focus:w-52 transition-all focus:text-sm focus:placeholder:opacity-0 duration-300 outline outline-gray-200 outline-solid p-2 pl-8 rounded-xl"
+                type="search"
+                placeholder="Type A Keyword"
+              />
+            </form>
+          </div>
+          <div class="icons flex items-center">
+            <span
+              class="relative before:content-[''] before:w-2 before:h-2 before:absolute before:bg-secondary-red before:rounded-full before:top-0 before:right-0"
+              ><i class="fa-regular fa-bell fa-lg"></i
+            ></span>
+            <img class="w-8 ml-3" src="imgs/avatar.png" alt="avatar" />
+          </div>
+        </div>
+        <!-- end head -->
+        <h1
+          class="m-5 mb-12 relative text-3xl font-bold before:content-[''] before:left-0 before:absolute before:w-32 before:h-1 before:bg-white before:-bottom-5 after:content-[''] after:left-0 after:absolute after:w-10 after:h-1 after:bg-black after:-bottom-5"
+        >
+          Courses
+        </h1>
+        <!-- start wrapper -->
+        <div
+          class="wrapper grid sm:grid-cols-2 xl:grid-cols-4 xl:gap-2 xl:mx-5 xl:mb-5"
+        >
+          <!-- Mastering Web Design -->
+          <div
+            class="mastering-web-design relative mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <img
+              class="w-16 rounded-full absolute top-5 left-5 border-2 border-solid border-white"
+              src="imgs/team-01.png"
+              alt="team"
+            />
+            <img class="w-full" src="imgs/course-01.jpg" alt="course" />
+            <div class="p-5 border-b border-gray-200 border-solid">
+              <h3 class="font-bold">Mastering Web Design</h3>
+              <p class="text-gray-400 mt-4 pb-2">
+                Master The Art Of Web Designing And Mocking, Prototyping And
+                Creating Web Design Architecture
+              </p>
+            </div>
+            <div class="relative">
+              <span
+                class="bg-primary px-2 py-1 rounded-md text-white text-sm left-1/2 -top-3.5 absolute -translate-x-1/2"
+                >Course Info
+              </span>
+            </div>
+            <div class="flex justify-between p-4 text-gray-400">
+              <div><i class="fa-regular fa-user"></i>950</div>
+              <div>165$</div>
+            </div>
+          </div>
+          <!-- Mastering Web Design -->
+          <!-- Mastering Data Structure And Algorithms-->
+          <div
+            class="mastering-data-structure-and-algorithms relative mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <img
+              class="w-16 rounded-full absolute top-5 left-5 border-2 border-solid border-white"
+              src="imgs/team-02.png"
+              alt="team"
+            />
+            <img class="w-full" src="imgs/course-02.jpg" alt="course" />
+            <div class="p-5 border-b border-gray-200 border-solid">
+              <h3 class="font-bold">Data Structure And Algorithms</h3>
+              <p class="text-gray-400 mt-4 pb-2">
+                Master The Art Of Data Strcuture And Famous Algorithms Like
+                Sorting, Dividing And Conquering
+              </p>
+            </div>
+            <div class="relative">
+              <span
+                class="bg-primary px-2 py-1 rounded-md text-white text-sm left-1/2 -top-3.5 absolute -translate-x-1/2"
+                >Course Info
+              </span>
+            </div>
+            <div class="flex justify-between p-4 text-gray-400">
+              <div><i class="fa-regular fa-user"></i>920</div>
+              <div>1265$</div>
+            </div>
+          </div>
+          <!-- Mastering Data Structure And Algorithms -->
+          <!-- Responsive Web Design-->
+          <div
+            class="responsive-web-design relative mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <img
+              class="w-16 rounded-full absolute top-5 left-5 border-2 border-solid border-white"
+              src="imgs/team-03.png"
+              alt="team"
+            />
+            <img class="w-full" src="imgs/course-03.jpg" alt="course" />
+            <div class="p-5 border-b border-gray-200 border-solid">
+              <h3 class="font-bold">Responsive Web Design</h3>
+              <p class="text-gray-400 mt-4 pb-2">
+                Mastering Responsive Web Design And Media Queries And Know
+                Everything About Breakpoints
+              </p>
+            </div>
+            <div class="relative">
+              <span
+                class="bg-primary px-2 py-1 rounded-md text-white text-sm left-1/2 -top-3.5 absolute -translate-x-1/2"
+                >Course Info
+              </span>
+            </div>
+            <div class="flex justify-between p-4 text-gray-400">
+              <div><i class="fa-regular fa-user"></i>320</div>
+              <div>115$</div>
+            </div>
+          </div>
+          <!-- Responsive Web Design -->
+          <!-- Mastering Python-->
+          <div
+            class="mastering-python relative mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <img
+              class="w-16 rounded-full absolute top-5 left-5 border-2 border-solid border-white"
+              src="imgs/team-04.png"
+              alt="team"
+            />
+            <img class="w-full" src="imgs/course-04.jpg" alt="course" />
+            <div class="p-5 border-b border-gray-200 border-solid">
+              <h3 class="font-bold">Mastering Python</h3>
+              <p class="text-gray-400 mt-4 pb-2">
+                Mastering Python To Prepare For Data Science And AI And
+                Automating Things in Your Life
+              </p>
+            </div>
+            <div class="relative">
+              <span
+                class="bg-primary px-2 py-1 rounded-md text-white text-sm left-1/2 -top-3.5 absolute -translate-x-1/2"
+                >Course Info
+              </span>
+            </div>
+            <div class="flex justify-between p-4 text-gray-400">
+              <div><i class="fa-regular fa-user"></i>3920</div>
+              <div>923$</div>
+            </div>
+          </div>
+          <!-- Mastering Python -->
+          <!-- Mastering Web Design -->
+          <div
+            class="mastering-web-design relative mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <img
+              class="w-16 rounded-full absolute top-5 left-5 border-2 border-solid border-white"
+              src="imgs/team-01.png"
+              alt="team"
+            />
+            <img class="w-full" src="imgs/course-01.jpg" alt="course" />
+            <div class="p-5 border-b border-gray-200 border-solid">
+              <h3 class="font-bold">Mastering Web Design</h3>
+              <p class="text-gray-400 mt-4 pb-2">
+                Master The Art Of Web Designing And Mocking, Prototyping And
+                Creating Web Design Architecture
+              </p>
+            </div>
+            <div class="relative">
+              <span
+                class="bg-primary px-2 py-1 rounded-md text-white text-sm left-1/2 -top-3.5 absolute -translate-x-1/2"
+                >Course Info
+              </span>
+            </div>
+            <div class="flex justify-between p-4 text-gray-400">
+              <div><i class="fa-regular fa-user"></i>950</div>
+              <div>165$</div>
+            </div>
+          </div>
+          <!-- Mastering Web Design -->
+          <!-- Mastering Data Structure And Algorithms-->
+          <div
+            class="mastering-data-structure-and-algorithms relative mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <img
+              class="w-16 rounded-full absolute top-5 left-5 border-2 border-solid border-white"
+              src="imgs/team-02.png"
+              alt="team"
+            />
+            <img class="w-full" src="imgs/course-02.jpg" alt="course" />
+            <div class="p-5 border-b border-gray-200 border-solid">
+              <h3 class="font-bold">Data Structure And Algorithms</h3>
+              <p class="text-gray-400 mt-4 pb-2">
+                Master The Art Of Data Strcuture And Famous Algorithms Like
+                Sorting, Dividing And Conquering
+              </p>
+            </div>
+            <div class="relative">
+              <span
+                class="bg-primary px-2 py-1 rounded-md text-white text-sm left-1/2 -top-3.5 absolute -translate-x-1/2"
+                >Course Info
+              </span>
+            </div>
+            <div class="flex justify-between p-4 text-gray-400">
+              <div><i class="fa-regular fa-user"></i>920</div>
+              <div>1265$</div>
+            </div>
+          </div>
+          <!-- Mastering Data Structure And Algorithms -->
+          <!-- Responsive Web Design-->
+          <div
+            class="responsive-web-design relative mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <img
+              class="w-16 rounded-full absolute top-5 left-5 border-2 border-solid border-white"
+              src="imgs/team-03.png"
+              alt="team"
+            />
+            <img class="w-full" src="imgs/course-03.jpg" alt="course" />
+            <div class="p-5 border-b border-gray-200 border-solid">
+              <h3 class="font-bold">Responsive Web Design</h3>
+              <p class="text-gray-400 mt-4 pb-2">
+                Mastering Responsive Web Design And Media Queries And Know
+                Everything About Breakpoints
+              </p>
+            </div>
+            <div class="relative">
+              <span
+                class="bg-primary px-2 py-1 rounded-md text-white text-sm left-1/2 -top-3.5 absolute -translate-x-1/2"
+                >Course Info
+              </span>
+            </div>
+            <div class="flex justify-between p-4 text-gray-400">
+              <div><i class="fa-regular fa-user"></i>320</div>
+              <div>115$</div>
+            </div>
+          </div>
+          <!-- Responsive Web Design -->
+          <!-- Mastering Python-->
+          <div
+            class="mastering-python relative mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <img
+              class="w-16 rounded-full absolute top-5 left-5 border-2 border-solid border-white"
+              src="imgs/team-04.png"
+              alt="team"
+            />
+            <img class="w-full" src="imgs/course-04.jpg" alt="course" />
+            <div class="p-5 border-b border-gray-200 border-solid">
+              <h3 class="font-bold">Mastering Python</h3>
+              <p class="text-gray-400 mt-4 pb-2">
+                Mastering Python To Prepare For Data Science And AI And
+                Automating Things in Your Life
+              </p>
+            </div>
+            <div class="relative">
+              <span
+                class="bg-primary px-2 py-1 rounded-md text-white text-sm left-1/2 -top-3.5 absolute -translate-x-1/2"
+                >Course Info
+              </span>
+            </div>
+            <div class="flex justify-between p-4 text-gray-400">
+              <div><i class="fa-regular fa-user"></i>3920</div>
+              <div>923$</div>
+            </div>
+          </div>
+          <!-- Mastering Python -->
+          <!-- Responsive Web Design-->
+          <div
+            class="responsive-web-design relative mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <img
+              class="w-16 rounded-full absolute top-5 left-5 border-2 border-solid border-white"
+              src="imgs/team-03.png"
+              alt="team"
+            />
+            <img class="w-full" src="imgs/course-03.jpg" alt="course" />
+            <div class="p-5 border-b border-gray-200 border-solid">
+              <h3 class="font-bold">Responsive Web Design</h3>
+              <p class="text-gray-400 mt-4 pb-2">
+                Mastering Responsive Web Design And Media Queries And Know
+                Everything About Breakpoints
+              </p>
+            </div>
+            <div class="relative">
+              <span
+                class="bg-primary px-2 py-1 rounded-md text-white text-sm left-1/2 -top-3.5 absolute -translate-x-1/2"
+                >Course Info
+              </span>
+            </div>
+            <div class="flex justify-between p-4 text-gray-400">
+              <div><i class="fa-regular fa-user"></i>320</div>
+              <div>115$</div>
+            </div>
+          </div>
+          <!-- Responsive Web Design -->
+          <!-- Mastering Python-->
+          <div
+            class="mastering-python relative mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <img
+              class="w-16 rounded-full absolute top-5 left-5 border-2 border-solid border-white"
+              src="imgs/team-04.png"
+              alt="team"
+            />
+            <img class="w-full" src="imgs/course-04.jpg" alt="course" />
+            <div class="p-5 border-b border-gray-200 border-solid">
+              <h3 class="font-bold">Mastering Python</h3>
+              <p class="text-gray-400 mt-4 pb-2">
+                Mastering Python To Prepare For Data Science And AI And
+                Automating Things in Your Life
+              </p>
+            </div>
+            <div class="relative">
+              <span
+                class="bg-primary px-2 py-1 rounded-md text-white text-sm left-1/2 -top-3.5 absolute -translate-x-1/2"
+                >Course Info
+              </span>
+            </div>
+            <div class="flex justify-between p-4 text-gray-400">
+              <div><i class="fa-regular fa-user"></i>3920</div>
+              <div>923$</div>
+            </div>
+          </div>
+          <!-- Mastering Python -->
+        </div>
+        <!-- end wrapper -->
+      </div>
+    </div>
+  </body>
+</html>

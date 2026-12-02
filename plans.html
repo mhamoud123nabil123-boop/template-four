@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="src/output.css" />
+    <title>Plans</title>
+  </head>
+  <body>
+    <div class="page min-h-screen bg-[#f1f5f9] flex">
+      <!-- start sidebar -->
+      <div class="sidebar relative bg-white w-14 p-2 md:w-56 md:p-5 shadow-2xl">
+        <h3
+          class="text-sm md:text-xl font-bold mb-4 md:mb-7 text-center relative md:before:content-[''] md:before:-bottom-4 md:before:absolute md:before:w-20 md:before:h-0.5 md:before:bg-black md:before:left-1/2 md:before:-translate-1/2 md:after:content-[''] md:after:absolute md:after:-bottom-8.5 md:after:border-4 md:after:border-white md:after:border-solid md:after:rounded-full md:after:w-5 md:after:h-5 md:after:bg-black md:after:left-1/2 md:after:-translate-1/2"
+        >
+          Elzero
+        </h3>
+        <ul>
+          <li>
+            <a
+              href="index.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-chart-bar fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Dashboard</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="settings.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-solid fa-gear fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Settings</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="profile.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-user fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Profile</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="projects.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-solid fa-diagram-project fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Projects</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="courses.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-solid fa-graduation-cap fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Courses</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="friends.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-circle-user fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Friends</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="files.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-file fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Files</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="plans.html"
+              class="p-2.5 flex mb-2.5 active items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-credit-card fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Plans</span></a
+            >
+          </li>
+        </ul>
+      </div>
+      <!-- end sidebar -->
+      <!-- start content -->
+      <div class="content w-full overflow-hidden">
+        <!-- start head -->
+        <div
+          class="head flex bg-white justify-between px-1 py-4 sm:p-4 items-center"
+        >
+          <div class="search">
+            <form class="ml-2 sm:ml-3 relative">
+              <i
+                class="fa-solid text-secondary-grey fa-magnifying-glass absolute left-4 top-1/2 -translate-1/2"
+              ></i>
+              <input
+                class="w-32 focus:w-36 sm:w-44 sm:focus:w-52 transition-all focus:text-sm focus:placeholder:opacity-0 duration-300 outline outline-gray-200 outline-solid p-2 pl-8 rounded-xl"
+                type="search"
+                placeholder="Type A Keyword"
+              />
+            </form>
+          </div>
+          <div class="icons flex items-center">
+            <span
+              class="relative before:content-[''] before:w-2 before:h-2 before:absolute before:bg-secondary-red before:rounded-full before:top-0 before:right-0"
+              ><i class="fa-regular fa-bell fa-lg"></i
+            ></span>
+            <img class="w-8 ml-3" src="imgs/avatar.png" alt="avatar" />
+          </div>
+        </div>
+        <!-- end head -->
+        <h1
+          class="m-5 mb-12 relative text-3xl font-bold before:content-[''] before:left-0 before:absolute before:w-32 before:h-1 before:bg-white before:-bottom-5 after:content-[''] after:left-0 after:absolute after:w-10 after:h-1 after:bg-black after:-bottom-5"
+        >
+          Plans
+        </h1>
+        <!-- start wrapper -->
+        <div class="wrapper xl:grid xl:grid-cols-2 xl:gap-5 xl:mx-5 xl:mb-5">
+          <!-- start plan -->
+          <div
+            class="plan p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <div
+              class="text-white mb-5 text-center py-5 bg-secondary-green border-4 border-solid border-white outline-4 outline-solid outline-secondary-green"
+            >
+              <h2 class="font-bold text-2xl mb-1">Free</h2>
+              <div class="relative text-4xl w-fit mx-auto">
+                0.00
+                <span class="absolute block -top-4 -left-4 text-2xl">$</span>
+              </div>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-xmark fa-fw text-secondary-red"></i>
+              <p class="flex-1 text-sm sm:text-base">
+                Browse Content Without Ads
+              </p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-xmark fa-fw text-secondary-red"></i>
+              <p class="flex-1 text-sm sm:text-base">
+                Browse Content Without Ads
+              </p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-xmark fa-fw text-secondary-red"></i>
+              <p class="flex-1 text-sm sm:text-base">
+                Browse Content Without Ads
+              </p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-xmark fa-fw text-secondary-red"></i>
+              <p class="flex-1 text-sm sm:text-base">
+                Browse Content Without Ads
+              </p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-xmark fa-fw text-secondary-red"></i>
+              <p class="flex-1 text-sm sm:text-base">
+                Browse Content Without Ads
+              </p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-xmark fa-fw text-secondary-red"></i>
+              <p class="flex-1 text-sm sm:text-base">
+                Browse Content Without Ads
+              </p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-xmark fa-fw text-secondary-red"></i>
+              <p class="flex-1 text-sm sm:text-base">
+                Browse Content Without Ads
+              </p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-xmark fa-fw text-secondary-red"></i>
+              <p class="flex-1 text-sm sm:text-base">
+                Browse Content Without Ads
+              </p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <a
+              href="plans.html"
+              class="text-white bg-secondary-green py-1 px-2 rounded-md block w-fit mt-5 cursor-pointer"
+              >join</a
+            >
+          </div>
+          <div
+            class="plan p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <div
+              class="text-white mb-5 text-center py-5 bg-primary border-4 border-solid border-white outline-4 outline-solid outline-primary"
+            >
+              <h2 class="font-bold text-2xl mb-1">Basic</h2>
+              <div class="relative text-4xl w-fit mx-auto">
+                9.99
+                <span class="absolute block -top-4 -left-4 text-2xl">$</span>
+              </div>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-xmark fa-fw text-secondary-red"></i>
+              <p class="flex-1 text-sm sm:text-base">
+                Browse Content Without Ads
+              </p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-xmark fa-fw text-secondary-red"></i>
+              <p class="flex-1 text-sm sm:text-base">
+                Browse Content Without Ads
+              </p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-xmark fa-fw text-secondary-red"></i>
+              <p class="flex-1 text-sm sm:text-base">
+                Browse Content Without Ads
+              </p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-xmark fa-fw text-secondary-red"></i>
+              <p class="flex-1 text-sm sm:text-base">
+                Browse Content Without Ads
+              </p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <a
+              href="plans.html"
+              class="text-white bg-primary py-1 px-2 rounded-md block w-fit mt-5 cursor-pointer"
+              >join</a
+            >
+          </div>
+          <div
+            class="plan p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <div
+              class="text-white mb-5 text-center py-5 bg-secondary-orange border-4 border-solid border-white outline-4 outline-solid outline-secondary-orange"
+            >
+              <h2 class="font-bold text-2xl mb-1">Premium</h2>
+              <div class="relative text-4xl w-fit mx-auto">
+                19.99
+                <span class="absolute block -top-4 -left-4 text-2xl">$</span>
+              </div>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+            <div
+              class="flex justify-between items-center gap-1 mb-2 pb-2 border-b border-solid border-gray-200"
+            >
+              <i class="fa-solid fa-check fa-fw text-secondary-green"></i>
+              <p class="flex-1 text-sm sm:text-base">Access All Text Lessons</p>
+              <i class="fa-solid fa-circle-info text-secondary-grey"></i>
+            </div>
+
+            <span class="text-gray-400 text-center block"
+              >This Is Your Current Plan</span
+            >
+          </div>
+          <!-- end plan -->
+        </div>
+        <!-- end wrapper -->
+      </div>
+      <!-- end content -->
+    </div>
+  </body>
+</html>

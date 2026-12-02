@@ -1,0 +1,1172 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="src/output.css" />
+    <title>Dashboard</title>
+  </head>
+  <body>
+    <div class="page min-h-screen bg-[#f1f5f9] flex">
+      <!-- start sidebar -->
+      <div class="sidebar relative bg-white w-14 p-2 md:w-56 md:p-5 shadow-2xl">
+        <h3
+          class="text-sm md:text-xl font-bold mb-4 md:mb-7 text-center relative md:before:content-[''] md:before:-bottom-4 md:before:absolute md:before:w-20 md:before:h-0.5 md:before:bg-black md:before:left-1/2 md:before:-translate-1/2 md:after:content-[''] md:after:absolute md:after:-bottom-8.5 md:after:border-4 md:after:border-white md:after:border-solid md:after:rounded-full md:after:w-5 md:after:h-5 md:after:bg-black md:after:left-1/2 md:after:-translate-1/2"
+        >
+          Elzero
+        </h3>
+        <ul>
+          <li>
+            <a
+              href="index.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md active hover:bg-gray-200"
+              ><i class="fa-regular fa-chart-bar fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Dashboard</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="settings.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-solid fa-gear fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Settings</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="profile.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-user fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Profile</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="projects.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-solid fa-diagram-project fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Projects</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="courses.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-solid fa-graduation-cap fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Courses</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="friends.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-circle-user fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Friends</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="files.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-file fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Files</span></a
+            >
+          </li>
+          <li>
+            <a
+              href="plans.html"
+              class="p-2.5 flex mb-2.5 items-center rounded-md hover:bg-gray-200"
+              ><i class="fa-regular fa-credit-card fa-fw"></i
+              ><span class="ml-2 hidden md:block text-sm">Plans</span></a
+            >
+          </li>
+        </ul>
+      </div>
+      <!-- end sidebar -->
+      <!-- start content -->
+      <div class="content w-full overflow-hidden">
+        <!-- start head -->
+        <div
+          class="head flex bg-white justify-between px-1 py-4 sm:p-4 items-center"
+        >
+          <div class="search">
+            <form class="ml-2 sm:ml-3 relative">
+              <i
+                class="fa-solid text-secondary-grey fa-magnifying-glass absolute left-4 top-1/2 -translate-1/2"
+              ></i>
+              <input
+                class="w-32 focus:w-36 sm:w-44 sm:focus:w-52 transition-all focus:text-sm focus:placeholder:opacity-0 duration-300 outline outline-gray-200 outline-solid p-2 pl-8 rounded-xl"
+                type="search"
+                placeholder="Type A Keyword"
+              />
+            </form>
+          </div>
+          <div class="icons flex items-center">
+            <span
+              class="relative before:content-[''] before:w-2 before:h-2 before:absolute before:bg-secondary-red before:rounded-full before:top-0 before:right-0"
+              ><i class="fa-regular fa-bell fa-lg"></i
+            ></span>
+            <img class="w-8 ml-3" src="imgs/avatar.png" alt="avatar" />
+          </div>
+        </div>
+        <!-- end head -->
+        <h1
+          class="m-5 mb-12 relative text-3xl font-bold before:content-[''] before:left-0 before:absolute before:w-32 before:h-1 before:bg-white before:-bottom-5 after:content-[''] after:left-0 after:absolute after:w-10 after:h-1 after:bg-black after:-bottom-5"
+        >
+          Dashboard
+        </h1>
+        <!-- start wrapper -->
+        <div class="wrapper xl:grid xl:grid-cols-2 xl:gap-5 xl:mx-5 xl:mb-5">
+          <!-- start welcome -->
+          <div
+            class="welcome mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <div
+              class="head-welcome p-10 md:p-3 bg-gray-200 flex justify-between"
+            >
+              <div>
+                <h2 class="text-2xl font-bold">Welcome</h2>
+                <p class="text-gray-400 font-medium mt-1">Elzero</p>
+              </div>
+              <img
+                class="w-52 hidden md:block"
+                src="imgs/welcome.png"
+                alt="welcome"
+              />
+            </div>
+            <img
+              class="w-16 border-5 shadow-md mx-auto border-white border-solid rounded-full -mt-7 md:ml-5"
+              src="imgs/avatar.png"
+              alt="avatar"
+            />
+            <div
+              class="body-welcome p-7 border border-gray-100 border-solid my-5 md:flex text-center"
+            >
+              <div class="flex-1 mb-4 font-medium">
+                Osama Elzero
+                <span class="block mt-2 text-gray-400 text-sm">Developer</span>
+              </div>
+              <div class="flex-1 mb-4">
+                89
+                <span class="block mt-2 text-gray-400 text-sm">Projects</span>
+              </div>
+              <div class="flex-1 mb-4">
+                $8500
+                <span class="block mt-2 text-gray-400 text-sm">Earned</span>
+              </div>
+            </div>
+            <a
+              class="block w-fit bg-primary text-white hover:bg-primary-alt px-3 py-1 rounded-md mt-2 mb-3 sm:mb-14 mr-4 ml-auto"
+              href="#"
+              >profile</a
+            >
+          </div>
+          <!-- end welcome -->
+          <!-- start quick draft -->
+          <div
+            class="quick-draft p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <div>
+              <h2 class="text-2xl font-bold">Quick Draft</h2>
+              <p class="text-sm sm:text-base text-gray-400 font-medium mt-1">
+                Write A Draft For Your Ideas
+              </p>
+            </div>
+            <form>
+              <input
+                class="bg-gray-100 p-2 rounded-md w-full my-5 outline-none focus:text-sm"
+                type="text"
+                placeholder="Title"
+              />
+              <textarea
+                class="bg-gray-100 p-2 rounded-md w-full my-5 h-40 resize-none outline-none focus:text-sm"
+                placeholder="Your Thought"
+              ></textarea>
+              <input
+                class="block w-fit bg-primary text-white hover:bg-primary-alt px-3 py-1 rounded-md mt-2 mb-14 mr-4 ml-auto"
+                type="submit"
+                value="save"
+              />
+            </form>
+          </div>
+          <!-- end quick draft -->
+          <!-- start target -->
+          <div
+            class="target p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <div>
+              <h2 class="text-2xl font-bold">Yearly Targets</h2>
+              <p class="text-sm sm:text-base text-gray-400 font-medium mt-1">
+                Targets Of The Year
+              </p>
+            </div>
+            <div class="targer-row flex justify-between items-center my-4">
+              <div
+                class="h-14 w-14 sm:h-20 sm:w-20 bg-[#cce3ff] flex items-center justify-center mr-4"
+              >
+                <i class="fa-solid fa-dollar-sign fa-lg text-primary"></i>
+              </div>
+              <div class="details flex-1">
+                <span
+                  class="block text-sm md:text-base text-gray-400 font-medium mt-1"
+                  >Money</span
+                >
+                <span class="block text-sm md:text-base font-medium"
+                  >20.394$</span
+                >
+                <span
+                  class="block text-sm md:text-base bg-[#cce3ff] w-full h-1 mt-2 relative"
+                >
+                  <span
+                    class="block bg-primary absolute top-0 left-0 w-[70%] h-full before:content-['70%'] before:absolute before:px-2 before:py-1 before:bg-primary before:text-white before:text-sm before:bottom-5 before:-right-5 after:content-[''] after:absolute after:border-8 after:border-t-primary after:border-transparent after:border-solid after:bottom-1 after:-right-2"
+                  ></span>
+                </span>
+              </div>
+            </div>
+            <div class="targer-row flex justify-between items-center my-4">
+              <div
+                class="h-14 w-14 sm:h-20 sm:w-20 bg-[#fdecce] flex items-center justify-center mr-4"
+              >
+                <i class="fa-solid fa-code fa-lg text-secondary-orange"></i>
+              </div>
+              <div class="details flex-1">
+                <span class="block text-gray-400 font-medium mt-1"
+                  >projects</span
+                >
+                <span class="block text-sm md:text-base font-medium">36</span>
+                <span
+                  class="block text-sm md:text-base bg-[#fdecce] w-full h-1 mt-2 relative"
+                >
+                  <span
+                    class="block text-sm md:text-base bg-secondary-orange absolute top-0 left-0 w-[85%] h-full before:content-['85%'] before:absolute before:px-2 before:py-1 before:bg-secondary-orange before:text-white before:text-sm before:bottom-5 before:-right-5 after:content-[''] after:absolute after:border-8 after:border-t-secondary-orange after:border-transparent after:border-solid after:bottom-1 after:-right-2"
+                  ></span>
+                </span>
+              </div>
+            </div>
+            <div class="targer-row flex justify-between items-center my-4">
+              <div
+                class="h-14 w-14 sm:h-20 sm:w-20 bg-[#d3f3df] flex items-center justify-center mr-4"
+              >
+                <i
+                  class="fa-solid fa-people-group fa-lg text-secondary-green"
+                ></i>
+              </div>
+              <div class="details flex-1">
+                <span
+                  class="block text-sm md:text-base text-gray-400 font-medium mt-1"
+                  >Team</span
+                >
+                <span class="block text-sm md:text-base font-medium">11</span>
+                <span
+                  class="block text-sm md:text-base bg-[#d3f3df] w-full h-1 mt-2 relative"
+                >
+                  <span
+                    class="block bg-secondary-green absolute top-0 left-0 w-[70%] h-full before:content-['70%'] before:absolute before:px-2 before:py-1 before:bg-secondary-green before:text-white before:text-sm before:bottom-5 before:-right-5 after:content-[''] after:absolute after:border-8 after:border-t-secondary-green after:border-transparent after:border-solid after:bottom-1 after:-right-2"
+                  ></span>
+                </span>
+              </div>
+            </div>
+          </div>
+          <!-- end target -->
+          <!-- start tickets -->
+          <div
+            class="tickets p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <div>
+              <h2 class="text-2xl font-bold">Tickets Statistics</h2>
+              <p class="text-sm sm:text-base text-gray-400 font-medium mt-1">
+                Everything About Support Tickets
+              </p>
+            </div>
+            <div class="grid mt-4 gap-5 xl:grid-cols-2 text-center">
+              <div class="border border-gray-200 border-solid rounded-xl p-5">
+                <i
+                  class="fa-regular fa-rectangle-list fa-2x text-secondary-orange"
+                ></i>
+                <p class="font-bold text-xl my-2">2500</p>
+                <span class="text-sm text-gray-400">Total</span>
+              </div>
+              <div class="border border-gray-200 border-solid rounded-xl p-5">
+                <i class="fa-solid fa-spinner fa-2x text-primary"></i>
+                <p class="font-bold text-xl my-2">500</p>
+                <span class="text-sm text-gray-400">Pending</span>
+              </div>
+              <div class="border border-gray-200 border-solid rounded-xl p-5">
+                <i
+                  class="fa-regular fa-circle-check fa-2x text-secondary-green"
+                ></i>
+                <p class="font-bold text-xl my-2">1500</p>
+                <span class="text-sm text-gray-400">Closed</span>
+              </div>
+              <div class="border border-gray-200 border-solid rounded-xl p-5">
+                <i
+                  class="fa-regular fa-rectangle-xmark fa-2x text-secondary-red"
+                ></i>
+                <p class="font-bold text-xl my-2">220</p>
+                <span class="text-sm text-gray-400">deleted</span>
+              </div>
+            </div>
+          </div>
+          <!-- end tickets -->
+          <!-- start latest news -->
+          <div
+            class="latest-news p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <h2 class="text-2xl font-bold mb-5">Latest News</h2>
+            <div
+              class="row-latest-news text-center mb-5 p-5 border border-solid border-b-gray-200 border-transparent lg:text-left lg:flex lg:items-center"
+            >
+              <img
+                class="lg:w-25 rounded-md mx-auto mb-4 lg:mr-5"
+                src="imgs/news-01.png"
+                alt="news"
+              />
+              <div class="info flex-1">
+                <h3 class="text-lg font-bold">Created SASS Section</h3>
+                <p class="text-sm text-gray-400 font-medium mt-1">
+                  New SASS Examples & Tutorials
+                </p>
+              </div>
+              <div
+                class="mx-auto mt-4 label text-sm bg-gray-200 px-2 py-1 w-fit rounded-md"
+              >
+                3 Days Ago
+              </div>
+            </div>
+            <div
+              class="row-latest-news text-center mb-5 p-5 border border-solid border-b-gray-200 border-transparent lg:text-left lg:flex lg:items-center"
+            >
+              <img
+                class="lg:w-25 rounded-md mx-auto mb-4 lg:mr-5"
+                src="imgs/news-02.png"
+                alt="news"
+              />
+              <div class="info flex-1">
+                <h3 class="text-lg font-bold">Changed The Design</h3>
+                <p class="text-sm text-gray-400 font-medium mt-1">
+                  A Brand New Website Design
+                </p>
+              </div>
+              <div
+                class="mx-auto mt-4 label text-sm bg-gray-200 px-2 py-1 w-fit rounded-md"
+              >
+                5 Days Ago
+              </div>
+            </div>
+            <div
+              class="row-latest-news text-center mb-5 p-5 border border-solid border-b-gray-200 border-transparent lg:text-left lg:flex lg:items-center"
+            >
+              <img
+                class="lg:w-25 rounded-md mx-auto mb-4 lg:mr-5"
+                src="imgs/news-03.png"
+                alt="news"
+              />
+              <div class="info flex-1">
+                <h3 class="text-lg font-bold">Team Increased</h3>
+                <p class="text-sm text-gray-400 font-medium mt-1">
+                  3 Developers Joined The Team
+                </p>
+              </div>
+              <div
+                class="mx-auto mt-4 label text-sm bg-gray-200 px-2 py-1 w-fit rounded-md"
+              >
+                8 Days Ago
+              </div>
+            </div>
+            <div
+              class="row-latest-news text-center p-5 lg:text-left lg:flex lg:items-center"
+            >
+              <img
+                class="lg:w-25 rounded-md mx-auto mb-4 lg:mr-5"
+                src="imgs/news-04.png"
+                alt="news"
+              />
+              <div class="info flex-1">
+                <h3 class="text-lg font-bold">Added Payment Gateway</h3>
+                <p class="text-sm text-gray-400 font-medium mt-1">
+                  Many New Payment Gateways Added
+                </p>
+              </div>
+              <div
+                class="mx-auto mt-4 label text-sm bg-gray-200 px-2 py-1 w-fit rounded-md"
+              >
+                16 Days Ago
+              </div>
+            </div>
+          </div>
+          <!-- end latest news -->
+          <!-- start tasks -->
+          <div
+            class="tasks p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <h2 class="text-2xl font-bold mb-5">Latest Tasks</h2>
+            <div
+              class="row-tasks mb-5 p-5 flex items-center justify-between border border-solid border-b-gray-200 border-transparent"
+            >
+              <div class="info">
+                <h3 class="text-lg font-bold">Record One New Video</h3>
+                <p class="text-sm text-gray-400 font-medium mt-1">
+                  Record Python Create Exe Project
+                </p>
+              </div>
+              <div>
+                <i
+                  class="fa-regular fa-trash-can transition duration-300 hover:text-secondary-red cursor-pointer"
+                ></i>
+              </div>
+            </div>
+            <div
+              class="row-tasks mb-5 p-5 flex items-center justify-between border border-solid border-b-gray-200 border-transparent"
+            >
+              <div class="info">
+                <h3 class="text-lg font-bold">Write Article</h3>
+                <p class="text-sm text-gray-400 font-medium mt-1">
+                  Write Low Level vs High Level Languages
+                </p>
+              </div>
+              <div>
+                <i
+                  class="fa-regular fa-trash-can transition duration-300 hover:text-secondary-red cursor-pointer"
+                ></i>
+              </div>
+            </div>
+            <div
+              class="row-tasks mb-5 p-5 flex items-center justify-between border border-solid border-b-gray-200 border-transparent"
+            >
+              <div class="info">
+                <h3 class="text-lg font-bold">Finish Project</h3>
+                <p class="text-sm text-gray-400 font-medium mt-1">
+                  Publish Academy Programming Project
+                </p>
+              </div>
+              <div>
+                <i
+                  class="fa-regular fa-trash-can transition duration-300 hover:text-secondary-red cursor-pointer"
+                ></i>
+              </div>
+            </div>
+            <div
+              class="row-tasks mb-5 p-5 flex items-center justify-between border border-solid border-b-gray-200 border-transparent opacity-25 line-through"
+            >
+              <div class="info">
+                <h3 class="text-lg font-bold">Attend The Meeting</h3>
+                <p class="text-sm text-gray-400 font-medium mt-1">
+                  Attend The Project Business Analysis Meeting
+                </p>
+              </div>
+              <div>
+                <i
+                  class="fa-regular fa-trash-can transition duration-300 hover:text-secondary-red cursor-pointer"
+                ></i>
+              </div>
+            </div>
+            <div
+              class="row-tasks mb-5 p-5 flex items-center justify-between border border-solid border-b-gray-200 border-transparent"
+            >
+              <div class="info">
+                <h3 class="text-lg font-bold">Finish Lesson</h3>
+                <p class="text-sm text-gray-400 font-medium mt-1">
+                  Finish Teaching Flex Box
+                </p>
+              </div>
+              <div>
+                <i
+                  class="fa-regular fa-trash-can transition duration-300 hover:text-secondary-red cursor-pointer"
+                ></i>
+              </div>
+            </div>
+          </div>
+          <!-- end tasks -->
+          <!-- start top search -->
+          <div
+            class="top-search p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <h2 class="text-2xl font-bold mb-5">Top Search Items</h2>
+            <div class="row-search flex items-center justify-between">
+              <div class="text-gray-400 font-medium mt-1">Keyword</div>
+              <div class="text-gray-400 font-medium mt-1">Search Count</div>
+            </div>
+            <div class="row-search flex items-center justify-between py-4 my-4">
+              <div>Programming</div>
+              <div class="px-2 py-1 w-fit bg-gray-200 rounded-md">220</div>
+            </div>
+            <div class="row-search flex items-center justify-between py-4 my-4">
+              <div>JavaScript</div>
+              <div class="px-2 py-1 w-fit bg-gray-200 rounded-md">188</div>
+            </div>
+            <div class="row-search flex items-center justify-between py-4 my-4">
+              <div>PHP</div>
+              <div class="px-2 py-1 w-fit bg-gray-200 rounded-md">105</div>
+            </div>
+            <div class="row-search flex items-center justify-between py-4 my-4">
+              <div>Code</div>
+              <div class="px-2 py-1 w-fit bg-gray-200 rounded-md">340</div>
+            </div>
+            <div class="row-search flex items-center justify-between py-4 my-4">
+              <div>Design</div>
+              <div class="px-2 py-1 w-fit bg-gray-200 rounded-md">124</div>
+            </div>
+            <div class="row-search flex items-center justify-between py-4 my-4">
+              <div>Logic</div>
+              <div class="px-2 py-1 w-fit bg-gray-200 rounded-md">231</div>
+            </div>
+          </div>
+          <!-- end top search -->
+          <!-- start latest uploads -->
+          <div
+            class="latest-uploads p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <h2 class="text-2xl font-bold mb-5">Latest Uploads</h2>
+            <div
+              class="row-latest-uploads mb-3 p-3 flex justify-between items-center border border-solid border-b-gray-200 border-transparent"
+            >
+              <img
+                class="w-7 h-7 mr-2.5 sm:w-10 sm:h-10 sm:mr-5"
+                src="imgs/pdf.svg"
+                alt="pdf"
+              />
+              <div class="flex-1">
+                <h3 class="text-md font-bold">my-file.pdf</h3>
+                <p class="text-sm text-gray-400 font-medium mt-1">Elzero</p>
+              </div>
+              <div
+                class="mx-auto mt-4 label text-sm bg-gray-200 px-2 py-1 w-fit rounded-md"
+              >
+                2.9mb
+              </div>
+            </div>
+            <div
+              class="row-latest-uploads mb-3 p-3 flex justify-between items-center border border-solid border-b-gray-200 border-transparent"
+            >
+              <img
+                class="w-7 h-7 mr-2.5 sm:w-10 sm:h-10 sm:mr-5"
+                src="imgs/avi.svg"
+                alt="avi"
+              />
+              <div class="flex-1">
+                <h3 class="text-md font-bold">My-Video-File.avi</h3>
+                <p class="text-sm text-gray-400 font-medium mt-1">Admin</p>
+              </div>
+              <div
+                class="mx-auto mt-4 label text-sm bg-gray-200 px-2 py-1 w-fit rounded-md"
+              >
+                2mb
+              </div>
+            </div>
+            <div
+              class="row-latest-uploads mb-3 p-3 flex justify-between items-center border border-solid border-b-gray-200 border-transparent"
+            >
+              <img
+                class="w-7 h-7 mr-2.5 sm:w-10 sm:h-10 sm:mr-5"
+                src="imgs/psd.svg"
+                alt="psd"
+              />
+              <div class="flex-1">
+                <h3 class="text-md font-bold">My-Psd-File.pdf</h3>
+                <p class="text-sm text-gray-400 font-medium mt-1">Osama</p>
+              </div>
+              <div
+                class="mx-auto mt-4 label text-sm bg-gray-200 px-2 py-1 w-fit rounded-md"
+              >
+                3.2mb
+              </div>
+            </div>
+            <div
+              class="row-latest-uploads mb-3 p-3 flex justify-between items-center border border-solid border-b-gray-200 border-transparent"
+            >
+              <img
+                class="w-7 h-7 mr-2.5 sm:w-10 sm:h-10 sm:mr-5"
+                src="imgs/zip.svg"
+                alt="zip"
+              />
+              <div class="flex-1">
+                <h3 class="text-md font-bold">My-Zip-File.pdf</h3>
+                <p class="text-sm text-gray-400 font-medium mt-1">User</p>
+              </div>
+              <div
+                class="mx-auto mt-4 label text-sm bg-gray-200 px-2 py-1 w-fit rounded-md"
+              >
+                2.3mb
+              </div>
+            </div>
+            <div
+              class="row-latest-uploads mb-3 p-3 flex justify-between items-center border border-solid border-b-gray-200 border-transparent"
+            >
+              <img
+                class="w-7 h-7 mr-2.5 sm:w-10 sm:h-10 sm:mr-5"
+                src="imgs/dll.svg"
+                alt="dll"
+              />
+              <div class="flex-1">
+                <h3 class="text-md font-bold">My-DLL-File.pdf</h3>
+                <p class="text-sm text-gray-400 font-medium mt-1">Admin</p>
+              </div>
+              <div
+                class="mx-auto mt-4 label text-sm bg-gray-200 px-2 py-1 w-fit rounded-md"
+              >
+                2.4mb
+              </div>
+            </div>
+            <div
+              class="row-latest-uploads mb-3 p-3 flex justify-between items-center"
+            >
+              <img
+                class="w-7 h-7 mr-2.5 sm:w-10 sm:h-10 sm:mr-5"
+                src="imgs/eps.svg"
+                alt="eps"
+              />
+              <div class="flex-1">
+                <h3 class="text-md font-bold">My-Eps-File.pdf</h3>
+                <p class="text-sm text-gray-400 font-medium mt-1">Designer</p>
+              </div>
+              <div
+                class="mx-auto mt-4 label text-sm bg-gray-200 px-2 py-1 w-fit rounded-md"
+              >
+                9.4mb
+              </div>
+            </div>
+          </div>
+          <!-- end latest uploads -->
+          <!-- start Last Project Progress -->
+          <div
+            class="last-project p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md relative"
+          >
+            <h2 class="text-2xl font-bold mb-5">Last Project Progress</h2>
+            <ul
+              class="relative m-0 sm:before:content-[''] sm:before:absolute sm:before:h-full sm:before:w-0.5 sm:before:bg-primary sm:before:left-2.25"
+            >
+              <li
+                class="mb-4 font-medium sm:before:content-[''] sm:before:h-5 sm:before:w-5 sm:before:mr-4 sm:before:rounded-full sm:before:bg-primary sm:before:border-2 sm:before:border-white sm:before:border-solid sm:before:outline-2 sm:before:outline-primary sm:before:outline-solid sm:before:block flex items-center before:z-10"
+              >
+                Got The Project
+              </li>
+              <li
+                class="mb-4 font-medium sm:before:content-[''] sm:before:h-5 sm:before:w-5 sm:before:mr-4 sm:before:rounded-full sm:before:bg-primary sm:before:border-2 sm:before:border-white sm:before:border-solid sm:before:outline-2 sm:before:outline-primary sm:before:outline-solid sm:before:block flex items-center before:z-10"
+              >
+                Started The Project
+              </li>
+              <li
+                class="mb-4 font-medium sm:before:content-[''] sm:before:h-5 sm:before:w-5 sm:before:mr-4 sm:before:rounded-full sm:before:bg-primary sm:before:border-2 sm:before:border-white sm:before:border-solid sm:before:outline-2 sm:before:outline-primary sm:before:outline-solid sm:before:block flex items-center before:z-10"
+              >
+                The Project About To Finish
+              </li>
+              <li
+                class="mb-4 font-medium sm:before:content-[''] sm:before:h-5 sm:before:w-5 sm:before:mr-4 sm:before:rounded-full sm:before:bg-primary sm:before:border-2 sm:before:border-white sm:before:border-solid sm:before:outline-2 sm:before:outline-primary sm:before:outline-solid sm:before:block flex items-center before:z-10"
+              >
+                Test The Project
+              </li>
+              <li
+                class="mb-4 font-medium sm:before:content-[''] sm:before:h-5 sm:before:w-5 sm:before:mr-4 sm:before:rounded-full sm:before:bg-primary sm:before:border-2 sm:before:border-white sm:before:border-solid sm:before:outline-2 sm:before:outline-primary sm:before:outline-solid sm:before:block flex items-center before:z-10"
+              >
+                Finish The Project & Get Money
+              </li>
+            </ul>
+            <img
+              class="absolute bottom-5 right-5 opacity-10 w-40"
+              src="imgs/project.png"
+              alt="project"
+            />
+          </div>
+          <!-- end Last Project Progress -->
+          <!-- start reminders Rminders -->
+          <div
+            class="reminders p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md relative"
+          >
+            <h2 class="text-2xl font-bold mb-5">Reminders</h2>
+            <ul>
+              <li class="flex items-center mb-3">
+                <span
+                  class="hidden sm:block rounded-full bg-primary w-4 h-4 mr-4"
+                ></span>
+                <div class="border-l-2 border-l-primary border-solid pl-4">
+                  <p class="font-semibold text-base">Check My Tasks List</p>
+                  <span class="text-gray-400 text-sm"
+                    >28/09/2022 - 12:00am</span
+                  >
+                </div>
+              </li>
+              <li class="flex items-center mb-3">
+                <span
+                  class="hidden sm:block rounded-full bg-secondary-green w-4 h-4 mr-4"
+                ></span>
+                <div
+                  class="border-l-2 border-l-secondary-green border-solid pl-4"
+                >
+                  <p class="font-semibold text-base">Check My Projects</p>
+                  <span class="text-gray-400 text-sm"
+                    >26/10/2022 - 12:00am</span
+                  >
+                </div>
+              </li>
+              <li class="flex items-center mb-3">
+                <span
+                  class="hidden sm:block rounded-full bg-secondary-orange w-4 h-4 mr-4"
+                ></span>
+                <div
+                  class="border-l-2 border-l-secondary-orange border-solid pl-4"
+                >
+                  <p class="font-semibold text-base">Call All My Clients</p>
+                  <span class="text-gray-400 text-sm"
+                    >05/11/2022 - 12:00am
+                  </span>
+                </div>
+              </li>
+              <li class="flex items-center">
+                <span
+                  class="hidden sm:block rounded-full bg-secondary-red w-4 h-4 mr-4"
+                ></span>
+                <div
+                  class="border-l-2 border-l-secondary-red border-solid pl-4"
+                >
+                  <p class="font-semibold text-base">
+                    Finish The Development Workshop
+                  </p>
+                  <span class="text-gray-400 text-sm"
+                    >20/12/2022 - 12:00am
+                  </span>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <!-- end reminders -->
+          <!-- start Latest Post -->
+          <div
+            class="latestpost l p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <h2 class="text-2xl font-bold mb-5">Latest Post</h2>
+            <div class="flex items-center mb-5">
+              <img class="w-12" src="imgs/avatar.png" alt="avatar" />
+              <div class="ml-3">
+                <span class="block font-bold">Osama Elzero</span>
+                <span class="text-gray-400">About 3 Hours Ago </span>
+              </div>
+            </div>
+            <div
+              class="capitalize leading-8 font-medium min-h-32 border-y border-y-gray-200 border-solid py-5"
+            >
+              You can fool all of the people some of the time, and some of the
+              people all of the time, but you can't fool all of the people all
+              of the time.
+            </div>
+            <div class="flex items-center justify-between pt-3 text-gray-400">
+              <div>
+                <i class="fa-regular fa-heart"></i
+                ><span class="ml-1">1.8m</span>
+              </div>
+              <div>
+                <i class="fa-regular fa-comments"></i
+                ><span class="ml-1">300k</span>
+              </div>
+            </div>
+          </div>
+          <!-- end Latest Post -->
+          <!-- start social media -->
+          <div
+            class="social-media p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+          >
+            <h2 class="text-2xl font-bold mb-5">Social Media Stats</h2>
+            <div
+              class="row-socila flex justify-between items-center h-16 mb-2.5 bg-[#d2ecfc]"
+            >
+              <div
+                class="bg-[#1da1f2] h-full w-10 sm:w-14 flex justify-center items-center duration-300 hover:rotate-6 text-white mr-1.5 sm:mr-5"
+              >
+                <i class="fa-brands fa-twitter fa-2x"></i>
+              </div>
+              <span
+                class="flex-1 text-[#1da1f2] font-medium text-sm sm:text-base"
+                >90K Follower
+              </span>
+              <a
+                href="#"
+                class="bg-[#1da1f2] py-1 px-2 rounded-md text-white mr-1 sm:mr-4 text-sm sm:text-base"
+                >Follow</a
+              >
+            </div>
+            <div
+              class="row-socila flex justify-between items-center h-16 mb-2.5 bg-[#d1e4fc]"
+            >
+              <div
+                class="bg-[#1877f2] h-full w-10 sm:w-14 flex justify-center items-center duration-300 hover:rotate-6 text-white mr-1.5 sm:mr-5"
+              >
+                <i class="fa-brands fa-facebook-f fa-2x"></i>
+              </div>
+              <span
+                class="flex-1 text-[#1877f2] font-medium text-sm sm:text-base"
+                >2M Like
+              </span>
+              <a
+                href="#"
+                class="bg-[#1877f2] py-1 px-2 rounded-md text-white mr-1 sm:mr-4 text-sm sm:text-base"
+                >Like</a
+              >
+            </div>
+            <div
+              class="row-socila flex justify-between items-center h-16 mb-2.5 bg-red-200"
+            >
+              <div
+                class="bg-red-600 h-full w-10 sm:w-14 flex justify-center items-center duration-300 hover:rotate-6 text-white mr-1.5 sm:mr-5"
+              >
+                <i class="fa-brands fa-youtube fa-2x"></i>
+              </div>
+              <span class="flex-1 text-red-600 font-medium text-sm sm:text-base"
+                >1M Subs
+              </span>
+              <a
+                href="#"
+                class="bg-red-600 py-1 px-2 rounded-md mr-1 sm:mr-4 text-white text-sm sm:text-base"
+                >Subscripe</a
+              >
+            </div>
+            <div
+              class="row-socila flex justify-between items-center h-16 mb-2.5 bg-[#cce4f0]"
+            >
+              <div
+                class="bg-[#0077b5] h-full w-10 sm:w-14 flex justify-center items-center duration-300 hover:rotate-6 text-white mr-1.5 sm:mr-5"
+              >
+                <i class="fa-brands fa-linkedin fa-2x"></i>
+              </div>
+              <span
+                class="flex-1 text-[#0077b5] font-medium text-sm sm:text-base"
+                >150k
+              </span>
+              <a
+                href="#"
+                class="bg-[#0077b5] py-1 px-2 rounded-md mr-1 sm:mr-4 text-white text-sm sm:text-base"
+                >Follow</a
+              >
+            </div>
+          </div>
+          <!-- end social media -->
+        </div>
+        <!-- end wrapper -->
+        <!-- start project tables -->
+        <div
+          class="project xl:mx-7 xl:mb-5 p-5 mx-2 mb-4 bg-white rounded-xl overflow-hidden shadow-md"
+        >
+          <h2 class="text-2xl font-bold mb-5">Projects</h2>
+          <div class="overflow-x-auto">
+            <table class="text-left w-full min-w-250">
+              <thead>
+                <tr>
+                  <th class="bg-gray-200 p-2.5">Name</th>
+                  <th class="bg-gray-200 p-2.5">Finish Date</th>
+                  <th class="bg-gray-200 p-2.5">Client</th>
+                  <th class="bg-gray-200 p-2.5">Price</th>
+                  <th class="bg-gray-200 p-2.5">Team</th>
+                  <th class="bg-gray-200 p-2.5">Status</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="hover:bg-gray-100">
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    Ministry Wikipedia
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    10 May 2022
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    Ministry
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    $5300
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    <img
+                      src="imgs/team-01.png"
+                      class="w-8 rounded-full inline-block border-2 border-white border-solid"
+                      alt="team"
+                    />
+                    <img
+                      src="imgs/team-02.png"
+                      class="w-8 rounded-full inline-block -ml-4.5 border-2 border-white border-solid"
+                      alt="team"
+                    /><img
+                      src="imgs/team-03.png"
+                      class="w-8 rounded-full inline-block -ml-4.5 border-2 border-white border-solid"
+                      alt="team"
+                    /><img
+                      src="imgs/team-04.png"
+                      class="w-8 rounded-full inline-block -ml-4.5 border-2 border-white border-solid"
+                      alt="team"
+                    /><img
+                      src="imgs/team-05.png"
+                      class="w-8 rounded-full inline-block -ml-4.5 border-2 border-white border-solid"
+                      alt="team"
+                    />
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    <span
+                      class="bg-amber-400 rounded-md px-2 py-1 text-white text-sm"
+                      >Pending</span
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-gray-100">
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    Elzero Shop
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    12 Oct 2021
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    Elzero Company
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    $1500
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    <img
+                      src="imgs/team-01.png"
+                      class="w-8 rounded-full inline-block border-2 border-white border-solid"
+                      alt="team"
+                    />
+                    <img
+                      src="imgs/team-04.png"
+                      class="w-8 rounded-full inline-block -ml-4.5 border-2 border-white border-solid"
+                      alt="team"
+                    /><img
+                      src="imgs/team-05.png"
+                      class="w-8 rounded-full inline-block -ml-4.5 border-2 border-white border-solid"
+                      alt="team"
+                    />
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    <span
+                      class="bg-blue-500 rounded-md px-2 py-1 text-white text-sm"
+                      >In Progress</span
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-gray-100">
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    Bouba App
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    05 Sep 2021
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    Bouba
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    $800
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    <img
+                      src="imgs/team-01.png"
+                      class="w-8 rounded-full inline-block border-2 border-white border-solid"
+                      alt="team"
+                    />
+                    <img
+                      src="imgs/team-03.png"
+                      class="w-8 rounded-full inline-block -ml-4.5 border-2 border-white border-solid"
+                      alt="team"
+                    /><img
+                      src="imgs/team-04.png"
+                      class="w-8 rounded-full inline-block -ml-4.5 border-2 border-white border-solid"
+                      alt="team"
+                    /><img
+                      src="imgs/team-05.png"
+                      class="w-8 rounded-full inline-block -ml-4.5 border-2 border-white border-solid"
+                      alt="team"
+                    />
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    <span
+                      class="bg-green-500 rounded-md px-2 py-1 text-white text-sm"
+                      >Completed</span
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-gray-100">
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    Mahmoud Website
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    22 May 2021
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    Mahmoud
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    $600
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    <img
+                      src="imgs/team-01.png"
+                      class="w-8 rounded-full inline-block border-2 border-white border-solid"
+                      alt="team"
+                    />
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    <span
+                      class="bg-red-500 rounded-md px-2 py-1 text-white text-sm"
+                      >Rejected</span
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-gray-100">
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    Ministry Wikipedia
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    10 May 2022
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    Ministry
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    $5300
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    <img
+                      src="imgs/team-01.png"
+                      class="w-8 rounded-full inline-block border-2 border-white border-solid"
+                      alt="team"
+                    />
+                    <img
+                      src="imgs/team-02.png"
+                      class="w-8 rounded-full inline-block -ml-4.5 border-2 border-white border-solid"
+                      alt="team"
+                    /><img
+                      src="imgs/team-03.png"
+                      class="w-8 rounded-full inline-block -ml-4.5 border-2 border-white border-solid"
+                      alt="team"
+                    /><img
+                      src="imgs/team-04.png"
+                      class="w-8 rounded-full inline-block -ml-4.5 border-2 border-white border-solid"
+                      alt="team"
+                    /><img
+                      src="imgs/team-05.png"
+                      class="w-8 rounded-full inline-block -ml-4.5 border-2 border-white border-solid"
+                      alt="team"
+                    />
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    <span
+                      class="bg-amber-400 rounded-md px-2 py-1 text-white text-sm"
+                      >Pending</span
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-gray-100">
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    Elzero Shop
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    12 Oct 2021
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    Elzero Company
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    $1500
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    <img
+                      src="imgs/team-01.png"
+                      class="w-8 rounded-full inline-block border-2 border-white border-solid"
+                      alt="team"
+                    />
+                    <img
+                      src="imgs/team-04.png"
+                      class="w-8 rounded-full inline-block -ml-4.5 border-2 border-white border-solid"
+                      alt="team"
+                    /><img
+                      src="imgs/team-05.png"
+                      class="w-8 rounded-full inline-block -ml-4.5 border-2 border-white border-solid"
+                      alt="team"
+                    />
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    <span
+                      class="bg-blue-500 rounded-md px-2 py-1 text-white text-sm"
+                      >In Progress</span
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-gray-100">
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    Bouba App
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    05 Sep 2021
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    Bouba
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    $800
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    <img
+                      src="imgs/team-01.png"
+                      class="w-8 rounded-full inline-block border-2 border-white border-solid"
+                      alt="team"
+                    />
+                    <img
+                      src="imgs/team-03.png"
+                      class="w-8 rounded-full inline-block -ml-4.5 border-2 border-white border-solid"
+                      alt="team"
+                    /><img
+                      src="imgs/team-04.png"
+                      class="w-8 rounded-full inline-block -ml-4.5 border-2 border-white border-solid"
+                      alt="team"
+                    /><img
+                      src="imgs/team-05.png"
+                      class="w-8 rounded-full inline-block -ml-4.5 border-2 border-white border-solid"
+                      alt="team"
+                    />
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    <span
+                      class="bg-green-500 rounded-md px-2 py-1 text-white text-sm"
+                      >Completed</span
+                    >
+                  </td>
+                </tr>
+                <tr class="hover:bg-gray-100">
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    Mahmoud Website
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    22 May 2021
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    Mahmoud
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    $600
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    <img
+                      src="imgs/team-01.png"
+                      class="w-8 rounded-full inline-block border-2 border-white border-solid"
+                      alt="team"
+                    />
+                  </td>
+                  <td class="p-2.5 border border-gray-200 border-solid">
+                    <span
+                      class="bg-red-500 rounded-md px-2 py-1 text-white text-sm"
+                      >Rejected</span
+                    >
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+        <!-- end project tables -->
+      </div>
+      <!-- end content -->
+    </div>
+  </body>
+</html>
